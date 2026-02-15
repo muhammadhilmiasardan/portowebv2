@@ -1,0 +1,54 @@
+Header: 
+Title (bold font 18px)
+Position (semi-bold font 14px)
+Project Date (semi-bold font 14px)
+____________________________________________________________________________
+(separate the header with main content with line)
+
+Main : 
+1. Program Overviews (Bold 16px the content regular 12px content: Jelaskan secara singkat apa itu program/produk dan apa tujuan utamanya. 
+
+Target Audiens: Siapa yang dituju? (misal: Mahasiswa semester akhir, Fresh graduates).
+
+Durasi & Format: Berapa lama program berlangsung dan bagaimana formatnya? (misal: 8 minggu, online bootcamp).
+
+Key phrase template: "[Nama Program] is a [jenis program] designed for [target audiens] to achieve [tujuan utama]. It runs for [durasi] with a [format] structure.") 
+2. Documentations & Scale (Bold 16px the content regular 12px content: berisi dokumentasi projek (picture) atau apapun yang mewakili projek , serta jelaskan seberapa besar cakupan projek ini) 
+3. The Problem & Challenges (Bold 16px the content regular 12px content: Problem: Jelaskan kondisi "status quo" yang buruk sebelum Anda masuk.
+
+Poin kunci: Apa yang salah? Mengapa metode lama tidak berhasil? Apa yang dirasakan peserta/user?
+
+Key phrase template: "In previous years, [Projek] was a standard [deskripsi lama] with low engagement... When I took over as PM, I identified a core issue: [Masalah utama]."
+Challenges: [Nama Tantangan, misal: The Scale vs Quality Dilemma]
+
+The Growth Hack & Its Consequences:
+
+Ceritakan langkah cerdas awal Anda yang berhasil menarik massa (misal: Partnership), tapi sebutkan angka kenaikannya (misal: 50 ke 194 peserta).
+
+The Crisis (Konflik):
+
+Jelaskan efek samping negatif dari kenaikan tersebut. Apakah kualitas turun? Apakah dropout rate naik?
+
+Key phrase template: "However, this influx created a crisis: [Nama Krisis]. Many participants were... We risked having [Risiko Terburuk].") 
+4. Solution (Bold 16px the content regular 12px content: Strategi Utama, misal: Strategic Intervention & Quality Control]
+
+Jabarkan 3 langkah taktis untuk menyelamatkan situasi (gunakan format list):
+
+Langkah 1 (Pivot Narasi/Manajemen Krisis): Bagaimana Anda mengubah kekurangan menjadi kelebihan branding?
+
+Langkah 2 (Sistem Baru/Intervensi): Sistem apa yang Anda deploy untuk menjaga kualitas? (Misal: Micro-mentoring).
+
+Langkah 3 (Adaptabilitas): Bagaimana Anda menangani peserta yang tertinggal/remote? (Misal: Hybrid learning).) 
+5. Final Impact (Bold 16px the content regular 12px content: Final Impact (Hasil Akhir)
+Kuantitatif (Angka Hard Skill):
+
+Sebutkan % kenaikan partisipasi.
+
+Sebutkan % pertumbuhan follower/user.
+
+Kualitatif (Soft Skill/Culture):
+
+Validasi bahwa strategi Anda berhasil (produk berkualitas).
+
+Perubahan budaya organisasi (dari "sekadar event" menjadi "inkubator prestisius").) 
+

@@ -1,0 +1,81 @@
+/* [project]/components/MagicCard.module.css [client] (css) */
+.MagicCard-module__TL0fsW__magicCard {
+  background: var(--glass);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--glass-border);
+  z-index: 1;
+  --glow-x: 50%;
+  --glow-y: 50%;
+  --glow-intensity: 0;
+  --glow-radius: 400px;
+  --glow-color: #0047ab;
+  border-radius: 24px;
+  transition: transform .3s, box-shadow .3s;
+  position: relative;
+  overflow: hidden;
+}
+
+.MagicCard-module__TL0fsW__magicCard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px #0003;
+}
+
+.MagicCard-module__TL0fsW__magicCard:after {
+  content: "";
+  background: radial-gradient(var(--glow-radius) circle at var(--glow-x) var(--glow-y), var(--glow-color) 0%, #006eff99 40%, transparent 80%);
+  border-radius: inherit;
+  -webkit-mask-composite: xor;
+  pointer-events: none;
+  opacity: var(--glow-intensity);
+  z-index: 2;
+  padding: 2px;
+  transition: opacity .3s;
+  position: absolute;
+  inset: 0;
+  -webkit-mask-image: linear-gradient(#fff 0 0), linear-gradient(#fff 0 0);
+  mask-image: linear-gradient(#fff 0 0), linear-gradient(#fff 0 0);
+  -webkit-mask-position: 0 0, 0 0;
+  mask-position: 0 0, 0 0;
+  -webkit-mask-size: auto, auto;
+  mask-size: auto, auto;
+  -webkit-mask-repeat: repeat, repeat;
+  mask-repeat: repeat, repeat;
+  -webkit-mask-clip: content-box, border-box;
+  mask-clip: content-box, border-box;
+  -webkit-mask-origin: content-box, border-box;
+  mask-origin: content-box, border-box;
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  -webkit-mask-source-type: auto, auto;
+  mask-mode: match-source, match-source;
+}
+
+.MagicCard-module__TL0fsW__content {
+  z-index: 3;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  position: relative;
+}
+
+.MagicCard-module__TL0fsW__particle {
+  pointer-events: none;
+  z-index: 10;
+}
+
+.MagicCard-module__TL0fsW__particle:before {
+  content: "";
+  z-index: -1;
+  background: #0047ab33;
+  border-radius: 50%;
+  position: absolute;
+  inset: -2px;
+}
+
+.MagicCard-module__TL0fsW__ripple {
+  pointer-events: none;
+  z-index: 5;
+}
+
+/*# sourceMappingURL=components_MagicCard_module_css_65f1660e._.single.css.map*/

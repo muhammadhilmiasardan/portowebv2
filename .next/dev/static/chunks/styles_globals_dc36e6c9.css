@@ -1,0 +1,98 @@
+@import "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap";
+/* [project]/styles/globals.css [client] (css) */
+:root {
+  --primary: #0070f3;
+  --primary-glow: #0070f34d;
+  --secondary: #00dfd8;
+  --background: #000;
+  --foreground: #fff;
+  --muted: #888;
+  --glass: #ffffff0d;
+  --glass-border: #ffffff1a;
+  --font-main: "Inter", sans-serif;
+  --font-heading: "Outfit", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  background: var(--background);
+  max-width: 100vw;
+  color: var(--foreground);
+  font-family: var(--font-main);
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  min-height: 100vh;
+  position: relative;
+}
+
+.bg-blob {
+  filter: blur(80px);
+  z-index: -1;
+  opacity: .15;
+  border-radius: 50%;
+  width: 500px;
+  height: 500px;
+  animation: 20s infinite alternate float;
+  position: fixed;
+}
+
+.blob-1 {
+  background: var(--primary);
+  top: -100px;
+  left: -100px;
+}
+
+.blob-2 {
+  background: var(--secondary);
+  animation-delay: -5s;
+  bottom: -100px;
+  right: -100px;
+}
+
+@keyframes float {
+  0% {
+    transform: translate(0)scale(1);
+  }
+
+  50% {
+    transform: translate(100px, 50px)scale(1.1);
+  }
+
+  100% {
+    transform: translate(-50px, 100px)scale(.9);
+  }
+}
+
+.glass {
+  background: var(--glass);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--glass-border);
+  border-radius: 16px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, var(--primary), var(--secondary));
+  -webkit-text-fill-color: transparent;
+  color: #0000;
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+/*# sourceMappingURL=styles_globals_dc36e6c9.css.map*/

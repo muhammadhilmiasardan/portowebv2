@@ -1,0 +1,50 @@
+[00:00:35.542] Server  LOG     ✓ Ready in 28.4s
+[00:00:38.640] Server  LOG     ○ Compiling / ...
+[00:07:41.511] Server  LOG     ✓ Compiled in 12.4s
+[00:08:22.474] Server  LOG     ✓ Compiled in 2.4s
+[00:09:01.768] Server  LOG     ✓ Compiled in 1808ms
+[00:09:02.538] Browser ERROR   ./components/ProjectsSection.js:16:12
+Ecmascript file had an error
+  14 |     const sectionRef = useRef(null);
+  15 |     const [selectedProject, setSelectedProject] = useState(null);
+> 16 |     const [selectedProject, setSelectedProject] = useState(null);
+     |            ^^^^^^^^^^^^^^^
+  17 |     const [isModalOpen, setIsModalOpen] = useState(false);
+  18 |     const [[activeCategory, direction], setCategory] = useState(['Web & UI/UX', 0]);
+  19 |
+
+the name `selectedProject` is defined multiple times
+
+Import traces:
+  Browser:
+    ./components/ProjectsSection.js
+    ./pages/index.js
+
+  SSR:
+    ./components/ProjectsSection.js
+    ./pages/index.js
+[00:09:02.538] Browser ERROR   ./components/ProjectsSection.js:16:29
+Ecmascript file had an error
+  14 |     const sectionRef = useRef(null);
+  15 |     const [selectedProject, setSelectedProject] = useState(null);
+> 16 |     const [selectedProject, setSelectedProject] = useState(null);
+     |                             ^^^^^^^^^^^^^^^^^^
+  17 |     const [isModalOpen, setIsModalOpen] = useState(false);
+  18 |     const [[activeCategory, direction], setCategory] = useState(['Web & UI/UX', 0]);
+  19 |
+
+the name `setSelectedProject` is defined multiple times
+
+Import traces:
+  Browser:
+    ./components/ProjectsSection.js
+    ./pages/index.js
+
+  SSR:
+    ./components/ProjectsSection.js
+    ./pages/index.js
+[00:09:11.507] Server  LOG     ✓ Compiled in 1443ms
+[00:10:17.293] Server  LOG     ✓ Compiled in 282ms
+[00:10:19.317] Server  LOG     ✓ Compiled in 262ms
+[00:21:07.815] Server  LOG     ✓ Compiled in 15.3s
+[00:21:39.434] Server  LOG     ✓ Compiled in 4.2s

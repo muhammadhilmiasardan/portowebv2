@@ -1,0 +1,3056 @@
+module.exports = [
+"[project]/styles/Home.module.css [ssr] (css module)", ((__turbopack_context__) => {
+
+__turbopack_context__.v({
+  "aboutDescription": "Home-module__g21JLG__aboutDescription",
+  "aboutGrid": "Home-module__g21JLG__aboutGrid",
+  "aboutText": "Home-module__g21JLG__aboutText",
+  "badge": "Home-module__g21JLG__badge",
+  "bentoContainer": "Home-module__g21JLG__bentoContainer",
+  "card": "Home-module__g21JLG__card",
+  "cardDesc": "Home-module__g21JLG__cardDesc",
+  "cardGrid": "Home-module__g21JLG__cardGrid",
+  "cardTitle": "Home-module__g21JLG__cardTitle",
+  "certCard": "Home-module__g21JLG__certCard",
+  "certGrid": "Home-module__g21JLG__certGrid",
+  "certImage": "Home-module__g21JLG__certImage",
+  "certInfo": "Home-module__g21JLG__certInfo",
+  "certTitle": "Home-module__g21JLG__certTitle",
+  "col2": "Home-module__g21JLG__col2",
+  "contactGrid": "Home-module__g21JLG__contactGrid",
+  "contactIcon": "Home-module__g21JLG__contactIcon",
+  "contactLink": "Home-module__g21JLG__contactLink",
+  "cvBtn": "Home-module__g21JLG__cvBtn",
+  "expCompany": "Home-module__g21JLG__expCompany",
+  "experienceCard": "Home-module__g21JLG__experienceCard",
+  "footer": "Home-module__g21JLG__footer",
+  "glowOverlay": "Home-module__g21JLG__glowOverlay",
+  "grid": "Home-module__g21JLG__grid",
+  "hero": "Home-module__g21JLG__hero",
+  "heroCTA": "Home-module__g21JLG__heroCTA",
+  "heroContent": "Home-module__g21JLG__heroContent",
+  "heroImageContainer": "Home-module__g21JLG__heroImageContainer",
+  "heroSubtitle": "Home-module__g21JLG__heroSubtitle",
+  "heroText": "Home-module__g21JLG__heroText",
+  "heroTitle": "Home-module__g21JLG__heroTitle",
+  "main": "Home-module__g21JLG__main",
+  "modalBodyImage": "Home-module__g21JLG__modalBodyImage",
+  "modalClose": "Home-module__g21JLG__modalClose",
+  "modalCompany": "Home-module__g21JLG__modalCompany",
+  "modalContainer": "Home-module__g21JLG__modalContainer",
+  "modalContent": "Home-module__g21JLG__modalContent",
+  "modalDate": "Home-module__g21JLG__modalDate",
+  "modalHeader": "Home-module__g21JLG__modalHeader",
+  "modalImageWrapper": "Home-module__g21JLG__modalImageWrapper",
+  "modalList": "Home-module__g21JLG__modalList",
+  "modalOverlay": "Home-module__g21JLG__modalOverlay",
+  "modalPosition": "Home-module__g21JLG__modalPosition",
+  "modalSection": "Home-module__g21JLG__modalSection",
+  "modalSeparator": "Home-module__g21JLG__modalSeparator",
+  "modalSubSection": "Home-module__g21JLG__modalSubSection",
+  "modalTitle": "Home-module__g21JLG__modalTitle",
+  "modernCard": "Home-module__g21JLG__modernCard",
+  "navLinks": "Home-module__g21JLG__navLinks",
+  "navLogo": "Home-module__g21JLG__navLogo",
+  "navbar": "Home-module__g21JLG__navbar",
+  "navbarWrapper": "Home-module__g21JLG__navbarWrapper",
+  "primaryBtn": "Home-module__g21JLG__primaryBtn",
+  "profileCardAvatar": "Home-module__g21JLG__profileCardAvatar",
+  "profileCardAvatarWrapper": "Home-module__g21JLG__profileCardAvatarWrapper",
+  "profileCardBanner": "Home-module__g21JLG__profileCardBanner",
+  "profileCardContent": "Home-module__g21JLG__profileCardContent",
+  "profileCardMain": "Home-module__g21JLG__profileCardMain",
+  "profileCardName": "Home-module__g21JLG__profileCardName",
+  "profileCardRole": "Home-module__g21JLG__profileCardRole",
+  "profileCardSocials": "Home-module__g21JLG__profileCardSocials",
+  "profileImage": "Home-module__g21JLG__profileImage",
+  "roleTag": "Home-module__g21JLG__roleTag",
+  "row2": "Home-module__g21JLG__row2",
+  "secondaryBtn": "Home-module__g21JLG__secondaryBtn",
+  "section": "Home-module__g21JLG__section",
+  "sectionHeader": "Home-module__g21JLG__sectionHeader",
+  "sectionSubtitle": "Home-module__g21JLG__sectionSubtitle",
+  "sectionTitle": "Home-module__g21JLG__sectionTitle",
+  "socialIcon": "Home-module__g21JLG__socialIcon",
+  "socialLinks": "Home-module__g21JLG__socialLinks",
+  "spotlight": "Home-module__g21JLG__spotlight",
+  "spotlightCard": "Home-module__g21JLG__spotlightCard",
+  "spotlightContent": "Home-module__g21JLG__spotlightContent",
+  "tagGroup": "Home-module__g21JLG__tagGroup",
+  "tagLabel": "Home-module__g21JLG__tagLabel",
+  "techTag": "Home-module__g21JLG__techTag",
+});
+}),
+"[project]/components/ShapeBlur.js [ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+return __turbopack_context__.a(async (__turbopack_handle_async_dependencies__, __turbopack_async_result__) => { try {
+
+__turbopack_context__.s([
+    "default",
+    ()=>__TURBOPACK__default__export__
+]);
+var __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__ = __turbopack_context__.i("[externals]/react/jsx-dev-runtime [external] (react/jsx-dev-runtime, cjs)");
+var __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__ = __turbopack_context__.i("[externals]/react [external] (react, cjs)");
+var __TURBOPACK__imported__module__$5b$externals$5d2f$three__$5b$external$5d$__$28$three$2c$__esm_import$2c$__$5b$project$5d2f$node_modules$2f$three$29$__ = __turbopack_context__.i("[externals]/three [external] (three, esm_import, [project]/node_modules/three)");
+var __turbopack_async_dependencies__ = __turbopack_handle_async_dependencies__([
+    __TURBOPACK__imported__module__$5b$externals$5d2f$three__$5b$external$5d$__$28$three$2c$__esm_import$2c$__$5b$project$5d2f$node_modules$2f$three$29$__
+]);
+[__TURBOPACK__imported__module__$5b$externals$5d2f$three__$5b$external$5d$__$28$three$2c$__esm_import$2c$__$5b$project$5d2f$node_modules$2f$three$29$__] = __turbopack_async_dependencies__.then ? (await __turbopack_async_dependencies__)() : __turbopack_async_dependencies__;
+;
+;
+;
+const vertexShader = /* glsl */ `
+varying vec2 v_texcoord;
+void main() {
+    gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);
+    v_texcoord = uv;
+}
+`;
+const fragmentShader = /* glsl */ `
+varying vec2 v_texcoord;
+
+uniform vec2 u_mouse;
+uniform vec2 u_resolution;
+uniform float u_pixelRatio;
+
+uniform float u_shapeSize;
+uniform float u_roundness;
+uniform float u_borderSize;
+uniform float u_circleSize;
+uniform float u_circleEdge;
+
+#ifndef PI
+#define PI 3.1415926535897932384626433832795
+#endif
+#ifndef TWO_PI
+#define TWO_PI 6.2831853071795864769252867665590
+#endif
+
+#ifndef VAR
+#define VAR 0
+#endif
+
+#ifndef FNC_COORD
+#define FNC_COORD
+vec2 coord(in vec2 p) {
+    return p / u_resolution.xy;
+}
+#endif
+
+#define st0 coord(gl_FragCoord.xy)
+#define mx (u_mouse * u_pixelRatio / u_resolution.xy)
+
+float sdRoundRect(vec2 p, vec2 b, float r) {
+    vec2 d = abs(p - 0.5) * 2.0 - b + vec2(r);
+    return min(max(d.x, d.y), 0.0) + length(max(d, 0.0)) - r;
+}
+float sdCircle(in vec2 st, in vec2 center) {
+    return length(st - center) * 2.0;
+}
+float sdPoly(in vec2 p, in float w, in int sides) {
+    float a = atan(p.x, p.y) + PI;
+    float r = TWO_PI / float(sides);
+    float d = cos(floor(0.5 + a / r) * r - a) * length(max(abs(p) * 1.0, 0.0));
+    return d * 2.0 - w;
+}
+
+float aastep(float threshold, float value) {
+    float afwidth = length(vec2(dFdx(value), dFdy(value))) * 0.70710678118654757;
+    return smoothstep(threshold - afwidth, threshold + afwidth, value);
+}
+float fill(in float x) { return 1.0 - aastep(0.0, x); }
+float fill(float x, float size, float edge) {
+    return 1.0 - smoothstep(size - edge, size + edge, x);
+}
+float stroke(in float d, in float t) { return (1.0 - aastep(t, abs(d))); }
+float stroke(float x, float size, float w, float edge) {
+    float d = smoothstep(size - edge, size + edge, x + w * 0.5) - smoothstep(size - edge, size + edge, x - w * 0.5);
+    return clamp(d, 0.0, 1.0);
+}
+
+float strokeAA(float x, float size, float w, float edge) {
+    float afwidth = length(vec2(dFdx(x), dFdy(x))) * 0.70710678;
+    float d = smoothstep(size - edge - afwidth, size + edge + afwidth, x + w * 0.5)
+            - smoothstep(size - edge - afwidth, size + edge + afwidth, x - w * 0.5);
+    return clamp(d, 0.0, 1.0);
+}
+
+void main() {
+    vec2 st = st0;
+    vec2 posMouse = mx;
+
+    float size = u_shapeSize;
+    float roundness = u_roundness;
+    float borderSize = u_borderSize;
+    float circleSize = u_circleSize;
+    float circleEdge = u_circleEdge;
+
+    float sdfCircle = fill(
+        sdCircle(st, posMouse),
+        circleSize,
+        circleEdge
+    );
+
+    float sdf;
+    if (VAR == 0) {
+        sdf = sdRoundRect(st, vec2(size), roundness);
+        sdf = strokeAA(sdf, 0.0, borderSize, sdfCircle) * 4.0;
+    } else if (VAR == 1) {
+        sdf = sdCircle(st, vec2(0.5));
+        sdf = fill(sdf, 0.6, sdfCircle) * 1.2;
+    } else if (VAR == 2) {
+        sdf = sdCircle(st, vec2(0.5));
+        sdf = strokeAA(sdf, 0.58, 0.02, sdfCircle) * 4.0;
+    } else if (VAR == 3) {
+        sdf = sdPoly(st - vec2(0.5, 0.45), 0.3, 3);
+        sdf = fill(sdf, 0.05, sdfCircle) * 1.4;
+    } else if (VAR == 4) {
+        // Full Navbar Fill with Liquid Edges
+        sdf = sdRoundRect(st, vec2(1.0), 0.5);
+        sdf = fill(sdf, 0.8, sdfCircle * 0.5) * 0.4;
+    }
+
+    vec3 color = vec3(0.0); // Pure black base
+    float alpha = clamp(sdf, 0.0, 1.0) * 0.4; // Subtle dark overlay
+    gl_FragColor = vec4(color.rgb, alpha);
+}
+`;
+const ShapeBlur = ({ className = '', variation = 0, pixelRatioProp = ("TURBOPACK compile-time falsy", 0) ? "TURBOPACK unreachable" : 1, shapeSize = 1.2, roundness = 0.4, borderSize = 0.05, circleSize = 0.3, circleEdge = 0.5 })=>{
+    const mountRef = (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__["useRef"])();
+    (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__["useEffect"])(()=>{
+        const mount = mountRef.current;
+        let animationFrameId;
+        let time = 0, lastTime = 0;
+        const vMouse = new __TURBOPACK__imported__module__$5b$externals$5d2f$three__$5b$external$5d$__$28$three$2c$__esm_import$2c$__$5b$project$5d2f$node_modules$2f$three$29$__["Vector2"]();
+        const vMouseDamp = new __TURBOPACK__imported__module__$5b$externals$5d2f$three__$5b$external$5d$__$28$three$2c$__esm_import$2c$__$5b$project$5d2f$node_modules$2f$three$29$__["Vector2"]();
+        const vResolution = new __TURBOPACK__imported__module__$5b$externals$5d2f$three__$5b$external$5d$__$28$three$2c$__esm_import$2c$__$5b$project$5d2f$node_modules$2f$three$29$__["Vector2"]();
+        let w = 1, h = 1;
+        const scene = new __TURBOPACK__imported__module__$5b$externals$5d2f$three__$5b$external$5d$__$28$three$2c$__esm_import$2c$__$5b$project$5d2f$node_modules$2f$three$29$__["Scene"]();
+        const camera = new __TURBOPACK__imported__module__$5b$externals$5d2f$three__$5b$external$5d$__$28$three$2c$__esm_import$2c$__$5b$project$5d2f$node_modules$2f$three$29$__["OrthographicCamera"]();
+        camera.position.z = 1;
+        const renderer = new __TURBOPACK__imported__module__$5b$externals$5d2f$three__$5b$external$5d$__$28$three$2c$__esm_import$2c$__$5b$project$5d2f$node_modules$2f$three$29$__["WebGLRenderer"]({
+            alpha: true,
+            antialias: true
+        });
+        renderer.setClearColor(0x000000, 0);
+        mount.appendChild(renderer.domElement);
+        const geo = new __TURBOPACK__imported__module__$5b$externals$5d2f$three__$5b$external$5d$__$28$three$2c$__esm_import$2c$__$5b$project$5d2f$node_modules$2f$three$29$__["PlaneGeometry"](1, 1);
+        const material = new __TURBOPACK__imported__module__$5b$externals$5d2f$three__$5b$external$5d$__$28$three$2c$__esm_import$2c$__$5b$project$5d2f$node_modules$2f$three$29$__["ShaderMaterial"]({
+            vertexShader,
+            fragmentShader,
+            uniforms: {
+                u_mouse: {
+                    value: vMouseDamp
+                },
+                u_resolution: {
+                    value: vResolution
+                },
+                u_pixelRatio: {
+                    value: pixelRatioProp
+                },
+                u_shapeSize: {
+                    value: shapeSize
+                },
+                u_roundness: {
+                    value: roundness
+                },
+                u_borderSize: {
+                    value: borderSize
+                },
+                u_circleSize: {
+                    value: circleSize
+                },
+                u_circleEdge: {
+                    value: circleEdge
+                }
+            },
+            defines: {
+                VAR: variation
+            },
+            transparent: true
+        });
+        const quad = new __TURBOPACK__imported__module__$5b$externals$5d2f$three__$5b$external$5d$__$28$three$2c$__esm_import$2c$__$5b$project$5d2f$node_modules$2f$three$29$__["Mesh"](geo, material);
+        scene.add(quad);
+        const onPointerMove = (e)=>{
+            const rect = mount.getBoundingClientRect();
+            vMouse.set(e.clientX - rect.left, e.clientY - rect.top);
+        };
+        window.addEventListener('mousemove', onPointerMove);
+        window.addEventListener('pointermove', onPointerMove);
+        const resize = ()=>{
+            const container = mountRef.current;
+            if (!container) return;
+            w = container.clientWidth;
+            h = container.clientHeight;
+            const dpr = Math.min(window.devicePixelRatio, 2);
+            renderer.setSize(w, h);
+            renderer.setPixelRatio(dpr);
+            camera.left = -w / 2;
+            camera.right = w / 2;
+            camera.top = h / 2;
+            camera.bottom = -h / 2;
+            camera.updateProjectionMatrix();
+            quad.scale.set(w, h, 1);
+            vResolution.set(w, h).multiplyScalar(dpr);
+            material.uniforms.u_pixelRatio.value = dpr;
+        };
+        resize();
+        window.addEventListener('resize', resize);
+        const ro = new ResizeObserver(()=>resize());
+        if (mountRef.current) ro.observe(mountRef.current);
+        const update = ()=>{
+            time = performance.now() * 0.001;
+            const dt = time - lastTime;
+            lastTime = time;
+            [
+                'x',
+                'y'
+            ].forEach((k)=>{
+                vMouseDamp[k] = __TURBOPACK__imported__module__$5b$externals$5d2f$three__$5b$external$5d$__$28$three$2c$__esm_import$2c$__$5b$project$5d2f$node_modules$2f$three$29$__["MathUtils"].damp(vMouseDamp[k], vMouse[k], 8, dt);
+            });
+            renderer.render(scene, camera);
+            animationFrameId = requestAnimationFrame(update);
+        };
+        update();
+        return ()=>{
+            cancelAnimationFrame(animationFrameId);
+            window.removeEventListener('resize', resize);
+            if (ro) ro.disconnect();
+            window.removeEventListener('mousemove', onPointerMove);
+            window.removeEventListener('pointermove', onPointerMove);
+            if (mount && renderer.domElement.parentNode === mount) {
+                mount.removeChild(renderer.domElement);
+            }
+            renderer.dispose();
+        };
+    }, [
+        variation,
+        pixelRatioProp,
+        shapeSize,
+        roundness,
+        borderSize,
+        circleSize,
+        circleEdge
+    ]);
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+        className: className,
+        ref: mountRef,
+        style: {
+            width: '100%',
+            height: '100%'
+        }
+    }, void 0, false, {
+        fileName: "[project]/components/ShapeBlur.js",
+        lineNumber: 238,
+        columnNumber: 12
+    }, ("TURBOPACK compile-time value", void 0));
+};
+const __TURBOPACK__default__export__ = ShapeBlur;
+__turbopack_async_result__();
+} catch(e) { __turbopack_async_result__(e); } }, false);}),
+"[project]/components/Navbar.js [ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+return __turbopack_context__.a(async (__turbopack_handle_async_dependencies__, __turbopack_async_result__) => { try {
+
+__turbopack_context__.s([
+    "default",
+    ()=>__TURBOPACK__default__export__
+]);
+var __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__ = __turbopack_context__.i("[externals]/react/jsx-dev-runtime [external] (react/jsx-dev-runtime, cjs)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$link$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/link.js [ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__ = __turbopack_context__.i("[project]/styles/Home.module.css [ssr] (css module)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ShapeBlur$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/components/ShapeBlur.js [ssr] (ecmascript)");
+var __turbopack_async_dependencies__ = __turbopack_handle_async_dependencies__([
+    __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ShapeBlur$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__
+]);
+[__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ShapeBlur$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__] = __turbopack_async_dependencies__.then ? (await __turbopack_async_dependencies__)() : __turbopack_async_dependencies__;
+;
+;
+;
+;
+const Navbar = ()=>{
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("nav", {
+        className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].navbarWrapper,
+        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+            className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].navbar,
+            style: {
+                position: 'relative',
+                overflow: 'hidden'
+            },
+            children: [
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                    style: {
+                        position: 'absolute',
+                        inset: 0,
+                        zIndex: 0,
+                        opacity: 0.8
+                    },
+                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ShapeBlur$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__["default"], {
+                        variation: 4,
+                        shapeSize: 1.2,
+                        roundness: 0.5,
+                        borderSize: 0.03,
+                        circleSize: 0.3,
+                        circleEdge: 0.6
+                    }, void 0, false, {
+                        fileName: "[project]/components/Navbar.js",
+                        lineNumber: 10,
+                        columnNumber: 11
+                    }, ("TURBOPACK compile-time value", void 0))
+                }, void 0, false, {
+                    fileName: "[project]/components/Navbar.js",
+                    lineNumber: 9,
+                    columnNumber: 9
+                }, ("TURBOPACK compile-time value", void 0)),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                    style: {
+                        position: 'relative',
+                        zIndex: 1,
+                        display: 'flex',
+                        width: '100%',
+                        justifyContent: 'space-between',
+                        alignItems: 'center',
+                        height: '100%'
+                    },
+                    children: [
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                            className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].navLogo,
+                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$link$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__["default"], {
+                                href: "/",
+                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("span", {
+                                    className: "gradient-text",
+                                    style: {
+                                        fontSize: '1.5rem',
+                                        fontWeight: 700,
+                                        letterSpacing: '-1px'
+                                    },
+                                    children: "Hilmi"
+                                }, void 0, false, {
+                                    fileName: "[project]/components/Navbar.js",
+                                    lineNumber: 23,
+                                    columnNumber: 15
+                                }, ("TURBOPACK compile-time value", void 0))
+                            }, void 0, false, {
+                                fileName: "[project]/components/Navbar.js",
+                                lineNumber: 22,
+                                columnNumber: 13
+                            }, ("TURBOPACK compile-time value", void 0))
+                        }, void 0, false, {
+                            fileName: "[project]/components/Navbar.js",
+                            lineNumber: 21,
+                            columnNumber: 11
+                        }, ("TURBOPACK compile-time value", void 0)),
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("ul", {
+                            className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].navLinks,
+                            children: [
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("li", {
+                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$link$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__["default"], {
+                                        href: "#hero",
+                                        children: "Home"
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/Navbar.js",
+                                        lineNumber: 27,
+                                        columnNumber: 17
+                                    }, ("TURBOPACK compile-time value", void 0))
+                                }, void 0, false, {
+                                    fileName: "[project]/components/Navbar.js",
+                                    lineNumber: 27,
+                                    columnNumber: 13
+                                }, ("TURBOPACK compile-time value", void 0)),
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("li", {
+                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$link$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__["default"], {
+                                        href: "#about",
+                                        children: "About"
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/Navbar.js",
+                                        lineNumber: 28,
+                                        columnNumber: 17
+                                    }, ("TURBOPACK compile-time value", void 0))
+                                }, void 0, false, {
+                                    fileName: "[project]/components/Navbar.js",
+                                    lineNumber: 28,
+                                    columnNumber: 13
+                                }, ("TURBOPACK compile-time value", void 0)),
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("li", {
+                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$link$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__["default"], {
+                                        href: "#experience",
+                                        children: "Experience"
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/Navbar.js",
+                                        lineNumber: 29,
+                                        columnNumber: 17
+                                    }, ("TURBOPACK compile-time value", void 0))
+                                }, void 0, false, {
+                                    fileName: "[project]/components/Navbar.js",
+                                    lineNumber: 29,
+                                    columnNumber: 13
+                                }, ("TURBOPACK compile-time value", void 0)),
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("li", {
+                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$link$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__["default"], {
+                                        href: "#projects",
+                                        children: "Projects"
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/Navbar.js",
+                                        lineNumber: 30,
+                                        columnNumber: 17
+                                    }, ("TURBOPACK compile-time value", void 0))
+                                }, void 0, false, {
+                                    fileName: "[project]/components/Navbar.js",
+                                    lineNumber: 30,
+                                    columnNumber: 13
+                                }, ("TURBOPACK compile-time value", void 0)),
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("li", {
+                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$link$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__["default"], {
+                                        href: "#certificates",
+                                        children: "Certificates"
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/Navbar.js",
+                                        lineNumber: 31,
+                                        columnNumber: 17
+                                    }, ("TURBOPACK compile-time value", void 0))
+                                }, void 0, false, {
+                                    fileName: "[project]/components/Navbar.js",
+                                    lineNumber: 31,
+                                    columnNumber: 13
+                                }, ("TURBOPACK compile-time value", void 0)),
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("li", {
+                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$link$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__["default"], {
+                                        href: "#contact",
+                                        children: "Contact"
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/Navbar.js",
+                                        lineNumber: 32,
+                                        columnNumber: 17
+                                    }, ("TURBOPACK compile-time value", void 0))
+                                }, void 0, false, {
+                                    fileName: "[project]/components/Navbar.js",
+                                    lineNumber: 32,
+                                    columnNumber: 13
+                                }, ("TURBOPACK compile-time value", void 0))
+                            ]
+                        }, void 0, true, {
+                            fileName: "[project]/components/Navbar.js",
+                            lineNumber: 26,
+                            columnNumber: 11
+                        }, ("TURBOPACK compile-time value", void 0)),
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                            className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].navCTA,
+                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("a", {
+                                href: "https://drive.google.com/file/d/1FOtEESXaDquMOe2Kclnkgg73QfDXiKuS/view?usp=sharing",
+                                target: "_blank",
+                                rel: "noopener noreferrer",
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].cvBtn,
+                                children: "View CV"
+                            }, void 0, false, {
+                                fileName: "[project]/components/Navbar.js",
+                                lineNumber: 35,
+                                columnNumber: 13
+                            }, ("TURBOPACK compile-time value", void 0))
+                        }, void 0, false, {
+                            fileName: "[project]/components/Navbar.js",
+                            lineNumber: 34,
+                            columnNumber: 11
+                        }, ("TURBOPACK compile-time value", void 0))
+                    ]
+                }, void 0, true, {
+                    fileName: "[project]/components/Navbar.js",
+                    lineNumber: 20,
+                    columnNumber: 9
+                }, ("TURBOPACK compile-time value", void 0))
+            ]
+        }, void 0, true, {
+            fileName: "[project]/components/Navbar.js",
+            lineNumber: 8,
+            columnNumber: 7
+        }, ("TURBOPACK compile-time value", void 0))
+    }, void 0, false, {
+        fileName: "[project]/components/Navbar.js",
+        lineNumber: 7,
+        columnNumber: 5
+    }, ("TURBOPACK compile-time value", void 0));
+};
+const __TURBOPACK__default__export__ = Navbar;
+__turbopack_async_result__();
+} catch(e) { __turbopack_async_result__(e); } }, false);}),
+"[project]/components/BlurText.js [ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+return __turbopack_context__.a(async (__turbopack_handle_async_dependencies__, __turbopack_async_result__) => { try {
+
+__turbopack_context__.s([
+    "default",
+    ()=>__TURBOPACK__default__export__
+]);
+var __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__ = __turbopack_context__.i("[externals]/react/jsx-dev-runtime [external] (react/jsx-dev-runtime, cjs)");
+var __TURBOPACK__imported__module__$5b$externals$5d2f$framer$2d$motion__$5b$external$5d$__$28$framer$2d$motion$2c$__esm_import$2c$__$5b$project$5d2f$node_modules$2f$framer$2d$motion$29$__ = __turbopack_context__.i("[externals]/framer-motion [external] (framer-motion, esm_import, [project]/node_modules/framer-motion)");
+var __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__ = __turbopack_context__.i("[externals]/react [external] (react, cjs)");
+var __turbopack_async_dependencies__ = __turbopack_handle_async_dependencies__([
+    __TURBOPACK__imported__module__$5b$externals$5d2f$framer$2d$motion__$5b$external$5d$__$28$framer$2d$motion$2c$__esm_import$2c$__$5b$project$5d2f$node_modules$2f$framer$2d$motion$29$__
+]);
+[__TURBOPACK__imported__module__$5b$externals$5d2f$framer$2d$motion__$5b$external$5d$__$28$framer$2d$motion$2c$__esm_import$2c$__$5b$project$5d2f$node_modules$2f$framer$2d$motion$29$__] = __turbopack_async_dependencies__.then ? (await __turbopack_async_dependencies__)() : __turbopack_async_dependencies__;
+;
+;
+;
+const BlurText = ({ text, delay = 0, className = "" })=>{
+    const [mounted, setMounted] = (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__["useState"])(false);
+    (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__["useEffect"])(()=>setMounted(true), []);
+    const words = text.split(" ");
+    const container = {
+        hidden: {
+            opacity: 0
+        },
+        visible: (i = 1)=>({
+                opacity: 1,
+                transition: {
+                    staggerChildren: 0.12,
+                    delayChildren: delay * i
+                }
+            })
+    };
+    const child = {
+        visible: {
+            opacity: 1,
+            filter: "blur(0px)",
+            y: 0,
+            transition: {
+                type: "spring",
+                damping: 12,
+                stiffness: 100
+            }
+        },
+        hidden: {
+            opacity: 0,
+            filter: "blur(10px)",
+            y: 20,
+            transition: {
+                type: "spring",
+                damping: 12,
+                stiffness: 100
+            }
+        }
+    };
+    if (!mounted) return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("span", {
+        className: className,
+        children: text
+    }, void 0, false, {
+        fileName: "[project]/components/BlurText.js",
+        lineNumber: 41,
+        columnNumber: 26
+    }, ("TURBOPACK compile-time value", void 0));
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$externals$5d2f$framer$2d$motion__$5b$external$5d$__$28$framer$2d$motion$2c$__esm_import$2c$__$5b$project$5d2f$node_modules$2f$framer$2d$motion$29$__["motion"].span, {
+        style: {
+            display: "inline-flex",
+            flexWrap: "wrap",
+            justifyContent: "center"
+        },
+        variants: container,
+        initial: "hidden",
+        animate: "visible",
+        className: className,
+        children: words.map((word, index)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$externals$5d2f$framer$2d$motion__$5b$external$5d$__$28$framer$2d$motion$2c$__esm_import$2c$__$5b$project$5d2f$node_modules$2f$framer$2d$motion$29$__["motion"].span, {
+                variants: child,
+                style: {
+                    marginRight: "0.25em",
+                    display: "inline-block"
+                },
+                children: word
+            }, index, false, {
+                fileName: "[project]/components/BlurText.js",
+                lineNumber: 52,
+                columnNumber: 17
+            }, ("TURBOPACK compile-time value", void 0)))
+    }, void 0, false, {
+        fileName: "[project]/components/BlurText.js",
+        lineNumber: 44,
+        columnNumber: 9
+    }, ("TURBOPACK compile-time value", void 0));
+};
+const __TURBOPACK__default__export__ = BlurText;
+__turbopack_async_result__();
+} catch(e) { __turbopack_async_result__(e); } }, false);}),
+"[project]/components/ProfileCard.js [ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "default",
+    ()=>__TURBOPACK__default__export__
+]);
+var __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__ = __turbopack_context__.i("[externals]/react/jsx-dev-runtime [external] (react/jsx-dev-runtime, cjs)");
+var __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__ = __turbopack_context__.i("[externals]/react [external] (react, cjs)");
+;
+;
+const DEFAULT_INNER_GRADIENT = 'linear-gradient(145deg,#60496e8c 0%,#71C4FF44 100%)';
+const ANIMATION_CONFIG = {
+    INITIAL_DURATION: 1200,
+    INITIAL_X_OFFSET: 70,
+    INITIAL_Y_OFFSET: 60,
+    DEVICE_BETA_OFFSET: 20,
+    ENTER_TRANSITION_MS: 180
+};
+const clamp = (v, min = 0, max = 100)=>Math.min(Math.max(v, min), max);
+const round = (v, precision = 3)=>parseFloat(v.toFixed(precision));
+const adjust = (v, fMin, fMax, tMin, tMax)=>round(tMin + (tMax - tMin) * (v - fMin) / (fMax - fMin));
+const ProfileCardComponent = ({ avatarUrl = '/assets/profile.jpg', iconUrl, grainUrl, innerGradient, behindGlowEnabled = true, behindGlowColor, behindGlowSize, className = '', enableTilt = true, enableMobileTilt = false, mobileTiltSensitivity = 5, miniAvatarUrl, name = 'Javi A. Torres', title = 'Software Engineer', handle = 'javicodes', status = 'Online', contactText = 'Contact', showUserInfo = true, onContactClick })=>{
+    const [mounted, setMounted] = (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__["useState"])(false);
+    (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__["useEffect"])(()=>setMounted(true), []);
+    const wrapRef = (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__["useRef"])(null);
+    const shellRef = (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__["useRef"])(null);
+    const enterTimerRef = (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__["useRef"])(null);
+    const leaveRafRef = (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__["useRef"])(null);
+    const tiltEngine = (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__["useMemo"])(()=>{
+        if ("TURBOPACK compile-time truthy", 1) return null;
+        //TURBOPACK unreachable
+        ;
+        let rafId;
+        let running;
+        let lastTs;
+        let currentX;
+        let currentY;
+        let targetX;
+        let targetY;
+        const DEFAULT_TAU = undefined;
+        const INITIAL_TAU = undefined;
+        let initialUntil;
+        const setVarsFromXY = undefined;
+        const step = undefined;
+        const start = undefined;
+    }, [
+        enableTilt
+    ]);
+    const getOffsets = (evt, el)=>{
+        const rect = el.getBoundingClientRect();
+        return {
+            x: evt.clientX - rect.left,
+            y: evt.clientY - rect.top
+        };
+    };
+    const handlePointerMove = (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__["useCallback"])((event)=>{
+        const shell = shellRef.current;
+        if (!shell || !tiltEngine) return;
+        const { x, y } = getOffsets(event, shell);
+        tiltEngine.setTarget(x, y);
+    }, [
+        tiltEngine
+    ]);
+    const handlePointerEnter = (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__["useCallback"])((event)=>{
+        const shell = shellRef.current;
+        if (!shell || !tiltEngine) return;
+        shell.classList.add('active');
+        shell.classList.add('entering');
+        if (enterTimerRef.current) window.clearTimeout(enterTimerRef.current);
+        enterTimerRef.current = window.setTimeout(()=>{
+            shell.classList.remove('entering');
+        }, ANIMATION_CONFIG.ENTER_TRANSITION_MS);
+        const { x, y } = getOffsets(event, shell);
+        tiltEngine.setTarget(x, y);
+    }, [
+        tiltEngine
+    ]);
+    const handlePointerLeave = (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__["useCallback"])(()=>{
+        const shell = shellRef.current;
+        if (!shell || !tiltEngine) return;
+        tiltEngine.toCenter();
+        const checkSettle = ()=>{
+            const { x, y, tx, ty } = tiltEngine.getCurrent();
+            const settled = Math.hypot(tx - x, ty - y) < 0.6;
+            if (settled) {
+                shell.classList.remove('active');
+                leaveRafRef.current = null;
+            } else {
+                leaveRafRef.current = requestAnimationFrame(checkSettle);
+            }
+        };
+        if (leaveRafRef.current) cancelAnimationFrame(leaveRafRef.current);
+        leaveRafRef.current = requestAnimationFrame(checkSettle);
+    }, [
+        tiltEngine
+    ]);
+    const handleDeviceOrientation = (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__["useCallback"])((event)=>{
+        const shell = shellRef.current;
+        if (!shell || !tiltEngine) return;
+        const { beta, gamma } = event;
+        if (beta == null || gamma == null) return;
+        const centerX = shell.clientWidth / 2;
+        const centerY = shell.clientHeight / 2;
+        const x = clamp(centerX + gamma * mobileTiltSensitivity, 0, shell.clientWidth);
+        const y = clamp(centerY + (beta - ANIMATION_CONFIG.DEVICE_BETA_OFFSET) * mobileTiltSensitivity, 0, shell.clientHeight);
+        tiltEngine.setTarget(x, y);
+    }, [
+        tiltEngine,
+        mobileTiltSensitivity
+    ]);
+    (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__["useEffect"])(()=>{
+        if (!enableTilt || !tiltEngine) return;
+        const shell = shellRef.current;
+        if (!shell) return;
+        const pointerMoveHandler = handlePointerMove;
+        const pointerEnterHandler = handlePointerEnter;
+        const pointerLeaveHandler = handlePointerLeave;
+        const deviceOrientationHandler = handleDeviceOrientation;
+        shell.addEventListener('pointerenter', pointerEnterHandler);
+        shell.addEventListener('pointermove', pointerMoveHandler);
+        shell.addEventListener('pointerleave', pointerLeaveHandler);
+        const handleClick = ()=>{
+            if ("TURBOPACK compile-time truthy", 1) return;
+            //TURBOPACK unreachable
+            ;
+            const anyMotion = undefined;
+        };
+        shell.addEventListener('click', handleClick);
+        const initialX = (shell.clientWidth || 0) - ANIMATION_CONFIG.INITIAL_X_OFFSET;
+        const initialY = ANIMATION_CONFIG.INITIAL_Y_OFFSET;
+        tiltEngine.setImmediate(initialX, initialY);
+        tiltEngine.toCenter();
+        tiltEngine.beginInitial(ANIMATION_CONFIG.INITIAL_DURATION);
+        return ()=>{
+            shell.removeEventListener('pointerenter', pointerEnterHandler);
+            shell.removeEventListener('pointermove', pointerMoveHandler);
+            shell.removeEventListener('pointerleave', pointerLeaveHandler);
+            shell.removeEventListener('click', handleClick);
+            window.removeEventListener('deviceorientation', deviceOrientationHandler);
+            if (enterTimerRef.current) window.clearTimeout(enterTimerRef.current);
+            if (leaveRafRef.current) cancelAnimationFrame(leaveRafRef.current);
+            tiltEngine.cancel();
+            shell.classList.remove('entering');
+        };
+    }, [
+        enableTilt,
+        enableMobileTilt,
+        tiltEngine,
+        handlePointerMove,
+        handlePointerEnter,
+        handlePointerLeave,
+        handleDeviceOrientation
+    ]);
+    const cardStyle = (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__["useMemo"])(()=>({
+            '--icon': iconUrl ? `url(${iconUrl})` : 'none',
+            '--grain': grainUrl ? `url(${grainUrl})` : 'none',
+            '--inner-gradient': innerGradient ?? DEFAULT_INNER_GRADIENT,
+            '--behind-glow-color': behindGlowColor ?? 'rgba(125, 190, 255, 0.67)',
+            '--behind-glow-size': behindGlowSize ?? '50%'
+        }), [
+        iconUrl,
+        grainUrl,
+        innerGradient,
+        behindGlowColor,
+        behindGlowSize
+    ]);
+    const handleContactClick = (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__["useCallback"])(()=>{
+        onContactClick?.();
+    }, [
+        onContactClick
+    ]);
+    if (!mounted) return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+        className: `pc-card-wrapper ${className}`,
+        style: {
+            width: '320px',
+            height: '500px',
+            background: 'rgba(0,0,0,0.5)',
+            borderRadius: '30px'
+        }
+    }, void 0, false, {
+        fileName: "[project]/components/ProfileCard.js",
+        lineNumber: 309,
+        columnNumber: 26
+    }, ("TURBOPACK compile-time value", void 0));
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+        ref: wrapRef,
+        className: `pc-card-wrapper ${className}`.trim(),
+        style: cardStyle,
+        children: [
+            behindGlowEnabled && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                className: "pc-behind"
+            }, void 0, false, {
+                fileName: "[project]/components/ProfileCard.js",
+                lineNumber: 313,
+                columnNumber: 35
+            }, ("TURBOPACK compile-time value", void 0)),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                ref: shellRef,
+                className: "pc-card-shell",
+                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("section", {
+                    className: "pc-card",
+                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                        className: "pc-inside",
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                className: "pc-shine"
+                            }, void 0, false, {
+                                fileName: "[project]/components/ProfileCard.js",
+                                lineNumber: 317,
+                                columnNumber: 25
+                            }, ("TURBOPACK compile-time value", void 0)),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                className: "pc-glare"
+                            }, void 0, false, {
+                                fileName: "[project]/components/ProfileCard.js",
+                                lineNumber: 318,
+                                columnNumber: 25
+                            }, ("TURBOPACK compile-time value", void 0)),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                className: "pc-content pc-avatar-content",
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("img", {
+                                        className: "avatar",
+                                        src: avatarUrl,
+                                        alt: `${name || 'User'} avatar`,
+                                        loading: "lazy",
+                                        onError: (e)=>{
+                                            const t = e.target;
+                                            t.style.display = 'none';
+                                        }
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/ProfileCard.js",
+                                        lineNumber: 320,
+                                        columnNumber: 29
+                                    }, ("TURBOPACK compile-time value", void 0)),
+                                    showUserInfo && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                        className: "pc-user-info",
+                                        children: [
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                                className: "pc-user-details",
+                                                children: [
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                                        className: "pc-mini-avatar",
+                                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("img", {
+                                                            src: miniAvatarUrl || avatarUrl,
+                                                            alt: `${name || 'User'} mini avatar`,
+                                                            loading: "lazy",
+                                                            onError: (e)=>{
+                                                                const t = e.target;
+                                                                t.style.opacity = '0.5';
+                                                                t.src = avatarUrl;
+                                                            }
+                                                        }, void 0, false, {
+                                                            fileName: "[project]/components/ProfileCard.js",
+                                                            lineNumber: 334,
+                                                            columnNumber: 45
+                                                        }, ("TURBOPACK compile-time value", void 0))
+                                                    }, void 0, false, {
+                                                        fileName: "[project]/components/ProfileCard.js",
+                                                        lineNumber: 333,
+                                                        columnNumber: 41
+                                                    }, ("TURBOPACK compile-time value", void 0)),
+                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                                        className: "pc-user-text",
+                                                        children: [
+                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                                                className: "pc-handle",
+                                                                children: [
+                                                                    "@",
+                                                                    handle
+                                                                ]
+                                                            }, void 0, true, {
+                                                                fileName: "[project]/components/ProfileCard.js",
+                                                                lineNumber: 346,
+                                                                columnNumber: 45
+                                                            }, ("TURBOPACK compile-time value", void 0)),
+                                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                                                className: "pc-status",
+                                                                children: status
+                                                            }, void 0, false, {
+                                                                fileName: "[project]/components/ProfileCard.js",
+                                                                lineNumber: 347,
+                                                                columnNumber: 45
+                                                            }, ("TURBOPACK compile-time value", void 0))
+                                                        ]
+                                                    }, void 0, true, {
+                                                        fileName: "[project]/components/ProfileCard.js",
+                                                        lineNumber: 345,
+                                                        columnNumber: 41
+                                                    }, ("TURBOPACK compile-time value", void 0))
+                                                ]
+                                            }, void 0, true, {
+                                                fileName: "[project]/components/ProfileCard.js",
+                                                lineNumber: 332,
+                                                columnNumber: 37
+                                            }, ("TURBOPACK compile-time value", void 0)),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("button", {
+                                                className: "pc-contact-btn",
+                                                onClick: handleContactClick,
+                                                style: {
+                                                    pointerEvents: 'auto'
+                                                },
+                                                type: "button",
+                                                "aria-label": `Contact ${name || 'user'}`,
+                                                children: contactText
+                                            }, void 0, false, {
+                                                fileName: "[project]/components/ProfileCard.js",
+                                                lineNumber: 350,
+                                                columnNumber: 37
+                                            }, ("TURBOPACK compile-time value", void 0))
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "[project]/components/ProfileCard.js",
+                                        lineNumber: 331,
+                                        columnNumber: 33
+                                    }, ("TURBOPACK compile-time value", void 0))
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/components/ProfileCard.js",
+                                lineNumber: 319,
+                                columnNumber: 25
+                            }, ("TURBOPACK compile-time value", void 0)),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                className: "pc-content"
+                            }, void 0, false, {
+                                fileName: "[project]/components/ProfileCard.js",
+                                lineNumber: 362,
+                                columnNumber: 25
+                            }, ("TURBOPACK compile-time value", void 0))
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/components/ProfileCard.js",
+                        lineNumber: 316,
+                        columnNumber: 21
+                    }, ("TURBOPACK compile-time value", void 0))
+                }, void 0, false, {
+                    fileName: "[project]/components/ProfileCard.js",
+                    lineNumber: 315,
+                    columnNumber: 17
+                }, ("TURBOPACK compile-time value", void 0))
+            }, void 0, false, {
+                fileName: "[project]/components/ProfileCard.js",
+                lineNumber: 314,
+                columnNumber: 13
+            }, ("TURBOPACK compile-time value", void 0))
+        ]
+    }, void 0, true, {
+        fileName: "[project]/components/ProfileCard.js",
+        lineNumber: 312,
+        columnNumber: 9
+    }, ("TURBOPACK compile-time value", void 0));
+};
+const ProfileCard = /*#__PURE__*/ __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__["default"].memo(ProfileCardComponent);
+const __TURBOPACK__default__export__ = ProfileCard;
+}),
+"[project]/components/ShinyText.js [ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+return __turbopack_context__.a(async (__turbopack_handle_async_dependencies__, __turbopack_async_result__) => { try {
+
+__turbopack_context__.s([
+    "default",
+    ()=>__TURBOPACK__default__export__
+]);
+var __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__ = __turbopack_context__.i("[externals]/react/jsx-dev-runtime [external] (react/jsx-dev-runtime, cjs)");
+var __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__ = __turbopack_context__.i("[externals]/react [external] (react, cjs)");
+var __TURBOPACK__imported__module__$5b$externals$5d2f$framer$2d$motion__$5b$external$5d$__$28$framer$2d$motion$2c$__esm_import$2c$__$5b$project$5d2f$node_modules$2f$framer$2d$motion$29$__ = __turbopack_context__.i("[externals]/framer-motion [external] (framer-motion, esm_import, [project]/node_modules/framer-motion)");
+var __turbopack_async_dependencies__ = __turbopack_handle_async_dependencies__([
+    __TURBOPACK__imported__module__$5b$externals$5d2f$framer$2d$motion__$5b$external$5d$__$28$framer$2d$motion$2c$__esm_import$2c$__$5b$project$5d2f$node_modules$2f$framer$2d$motion$29$__
+]);
+[__TURBOPACK__imported__module__$5b$externals$5d2f$framer$2d$motion__$5b$external$5d$__$28$framer$2d$motion$2c$__esm_import$2c$__$5b$project$5d2f$node_modules$2f$framer$2d$motion$29$__] = __turbopack_async_dependencies__.then ? (await __turbopack_async_dependencies__)() : __turbopack_async_dependencies__;
+;
+;
+;
+const ShinyText = ({ text, disabled = false, speed = 2, className = '', color = '#b5b5b5', shineColor = '#ffffff', spread = 120, yoyo = false, pauseOnHover = false, direction = 'left', delay = 0 })=>{
+    const [mounted, setMounted] = (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__["useState"])(false);
+    (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__["useEffect"])(()=>setMounted(true), []);
+    const [isPaused, setIsPaused] = (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__["useState"])(false);
+    const progress = (0, __TURBOPACK__imported__module__$5b$externals$5d2f$framer$2d$motion__$5b$external$5d$__$28$framer$2d$motion$2c$__esm_import$2c$__$5b$project$5d2f$node_modules$2f$framer$2d$motion$29$__["useMotionValue"])(0);
+    const elapsedRef = (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__["useRef"])(0);
+    const lastTimeRef = (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__["useRef"])(null);
+    const directionRef = (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__["useRef"])(direction === 'left' ? 1 : -1);
+    const animationDuration = speed * 1000;
+    const delayDuration = delay * 1000;
+    (0, __TURBOPACK__imported__module__$5b$externals$5d2f$framer$2d$motion__$5b$external$5d$__$28$framer$2d$motion$2c$__esm_import$2c$__$5b$project$5d2f$node_modules$2f$framer$2d$motion$29$__["useAnimationFrame"])((time)=>{
+        if (!mounted || disabled || isPaused) {
+            lastTimeRef.current = null;
+            return;
+        }
+        if (lastTimeRef.current === null) {
+            lastTimeRef.current = time;
+            return;
+        }
+        const deltaTime = time - lastTimeRef.current;
+        lastTimeRef.current = time;
+        elapsedRef.current += deltaTime;
+        if (yoyo) {
+            const cycleDuration = animationDuration + delayDuration;
+            const fullCycle = cycleDuration * 2;
+            const cycleTime = elapsedRef.current % fullCycle;
+            if (cycleTime < animationDuration) {
+                // Forward animation: 0 -> 100
+                const p = cycleTime / animationDuration * 100;
+                progress.set(directionRef.current === 1 ? p : 100 - p);
+            } else if (cycleTime < cycleDuration) {
+                // Delay at end
+                progress.set(directionRef.current === 1 ? 100 : 0);
+            } else if (cycleTime < cycleDuration + animationDuration) {
+                // Reverse animation: 100 -> 0
+                const reverseTime = cycleTime - cycleDuration;
+                const p = 100 - reverseTime / animationDuration * 100;
+                progress.set(directionRef.current === 1 ? p : 100 - p);
+            } else {
+                // Delay at start
+                progress.set(directionRef.current === 1 ? 0 : 100);
+            }
+        } else {
+            const cycleDuration = animationDuration + delayDuration;
+            const cycleTime = elapsedRef.current % cycleDuration;
+            if (cycleTime < animationDuration) {
+                // Animation phase: 0 -> 100
+                const p = cycleTime / animationDuration * 100;
+                progress.set(directionRef.current === 1 ? p : 100 - p);
+            } else {
+                // Delay phase - hold at end (shine off-screen)
+                progress.set(directionRef.current === 1 ? 100 : 0);
+            }
+        }
+    });
+    (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__["useEffect"])(()=>{
+        directionRef.current = direction === 'left' ? 1 : -1;
+        elapsedRef.current = 0;
+        progress.set(0);
+    }, [
+        direction,
+        progress
+    ]);
+    // Transform: p=0 -> 150% (shine off right), p=100 -> -50% (shine off left)
+    const backgroundPosition = (0, __TURBOPACK__imported__module__$5b$externals$5d2f$framer$2d$motion__$5b$external$5d$__$28$framer$2d$motion$2c$__esm_import$2c$__$5b$project$5d2f$node_modules$2f$framer$2d$motion$29$__["useTransform"])(progress, (p)=>`${150 - p * 2}% center`);
+    const handleMouseEnter = (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__["useCallback"])(()=>{
+        if (pauseOnHover) setIsPaused(true);
+    }, [
+        pauseOnHover
+    ]);
+    const handleMouseLeave = (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__["useCallback"])(()=>{
+        if (pauseOnHover) setIsPaused(false);
+    }, [
+        pauseOnHover
+    ]);
+    const gradientStyle = {
+        backgroundImage: `linear-gradient(${spread}deg, ${color} 0%, ${color} 35%, ${shineColor} 50%, ${color} 65%, ${color} 100%)`,
+        backgroundSize: '200% auto',
+        WebkitBackgroundClip: 'text',
+        backgroundClip: 'text',
+        WebkitTextFillColor: 'transparent'
+    };
+    if (!mounted) return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("span", {
+        className: className,
+        style: {
+            ...gradientStyle,
+            color: color,
+            WebkitTextFillColor: color
+        },
+        children: text
+    }, void 0, false, {
+        fileName: "[project]/components/ShinyText.js",
+        lineNumber: 106,
+        columnNumber: 26
+    }, ("TURBOPACK compile-time value", void 0));
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$externals$5d2f$framer$2d$motion__$5b$external$5d$__$28$framer$2d$motion$2c$__esm_import$2c$__$5b$project$5d2f$node_modules$2f$framer$2d$motion$29$__["motion"].span, {
+        className: `shiny-text ${className}`,
+        style: {
+            ...gradientStyle,
+            backgroundPosition
+        },
+        onMouseEnter: handleMouseEnter,
+        onMouseLeave: handleMouseLeave,
+        children: text
+    }, void 0, false, {
+        fileName: "[project]/components/ShinyText.js",
+        lineNumber: 109,
+        columnNumber: 9
+    }, ("TURBOPACK compile-time value", void 0));
+};
+const __TURBOPACK__default__export__ = ShinyText;
+__turbopack_async_result__();
+} catch(e) { __turbopack_async_result__(e); } }, false);}),
+"[project]/components/HeroSection.js [ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+return __turbopack_context__.a(async (__turbopack_handle_async_dependencies__, __turbopack_async_result__) => { try {
+
+__turbopack_context__.s([
+    "default",
+    ()=>__TURBOPACK__default__export__
+]);
+var __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__ = __turbopack_context__.i("[externals]/react/jsx-dev-runtime [external] (react/jsx-dev-runtime, cjs)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__ = __turbopack_context__.i("[project]/styles/Home.module.css [ssr] (css module)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$BlurText$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/components/BlurText.js [ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ProfileCard$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/components/ProfileCard.js [ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ShinyText$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/components/ShinyText.js [ssr] (ecmascript)");
+var __turbopack_async_dependencies__ = __turbopack_handle_async_dependencies__([
+    __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$BlurText$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__,
+    __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ShinyText$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__
+]);
+[__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$BlurText$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__, __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ShinyText$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__] = __turbopack_async_dependencies__.then ? (await __turbopack_async_dependencies__)() : __turbopack_async_dependencies__;
+;
+;
+;
+;
+;
+const HeroSection = ()=>{
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("section", {
+        id: "hero",
+        className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].hero,
+        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+            className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].heroContent,
+            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].heroText,
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                        className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].badge,
+                        children: "Available for projects"
+                    }, void 0, false, {
+                        fileName: "[project]/components/HeroSection.js",
+                        lineNumber: 11,
+                        columnNumber: 21
+                    }, ("TURBOPACK compile-time value", void 0)),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("h1", {
+                        className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].heroTitle,
+                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$BlurText$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__["default"], {
+                            text: "Crafting Digital Experiences with Precision",
+                            delay: 0.2
+                        }, void 0, false, {
+                            fileName: "[project]/components/HeroSection.js",
+                            lineNumber: 13,
+                            columnNumber: 25
+                        }, ("TURBOPACK compile-time value", void 0))
+                    }, void 0, false, {
+                        fileName: "[project]/components/HeroSection.js",
+                        lineNumber: 12,
+                        columnNumber: 21
+                    }, ("TURBOPACK compile-time value", void 0)),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("p", {
+                        className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].heroSubtitle,
+                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ShinyText$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__["default"], {
+                            text: "Building high-performance web applications with a focus on premium user experience and modern design principles.",
+                            speed: 3
+                        }, void 0, false, {
+                            fileName: "[project]/components/HeroSection.js",
+                            lineNumber: 16,
+                            columnNumber: 25
+                        }, ("TURBOPACK compile-time value", void 0))
+                    }, void 0, false, {
+                        fileName: "[project]/components/HeroSection.js",
+                        lineNumber: 15,
+                        columnNumber: 21
+                    }, ("TURBOPACK compile-time value", void 0)),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                        className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].heroCTA,
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("a", {
+                                href: "#projects",
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].primaryBtn,
+                                children: "Explore My Work"
+                            }, void 0, false, {
+                                fileName: "[project]/components/HeroSection.js",
+                                lineNumber: 20,
+                                columnNumber: 25
+                            }, ("TURBOPACK compile-time value", void 0)),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("a", {
+                                href: "#contact",
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].secondaryBtn,
+                                children: "Get in Touch"
+                            }, void 0, false, {
+                                fileName: "[project]/components/HeroSection.js",
+                                lineNumber: 21,
+                                columnNumber: 25
+                            }, ("TURBOPACK compile-time value", void 0))
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/components/HeroSection.js",
+                        lineNumber: 19,
+                        columnNumber: 21
+                    }, ("TURBOPACK compile-time value", void 0))
+                ]
+            }, void 0, true, {
+                fileName: "[project]/components/HeroSection.js",
+                lineNumber: 10,
+                columnNumber: 17
+            }, ("TURBOPACK compile-time value", void 0))
+        }, void 0, false, {
+            fileName: "[project]/components/HeroSection.js",
+            lineNumber: 9,
+            columnNumber: 13
+        }, ("TURBOPACK compile-time value", void 0))
+    }, void 0, false, {
+        fileName: "[project]/components/HeroSection.js",
+        lineNumber: 8,
+        columnNumber: 9
+    }, ("TURBOPACK compile-time value", void 0));
+};
+const __TURBOPACK__default__export__ = HeroSection;
+__turbopack_async_result__();
+} catch(e) { __turbopack_async_result__(e); } }, false);}),
+"[project]/components/AboutSection.js [ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+return __turbopack_context__.a(async (__turbopack_handle_async_dependencies__, __turbopack_async_result__) => { try {
+
+__turbopack_context__.s([
+    "default",
+    ()=>__TURBOPACK__default__export__
+]);
+var __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__ = __turbopack_context__.i("[externals]/react/jsx-dev-runtime [external] (react/jsx-dev-runtime, cjs)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__ = __turbopack_context__.i("[project]/styles/Home.module.css [ssr] (css module)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ProfileCard$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/components/ProfileCard.js [ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$BlurText$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/components/BlurText.js [ssr] (ecmascript)");
+var __turbopack_async_dependencies__ = __turbopack_handle_async_dependencies__([
+    __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$BlurText$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__
+]);
+[__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$BlurText$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__] = __turbopack_async_dependencies__.then ? (await __turbopack_async_dependencies__)() : __turbopack_async_dependencies__;
+;
+;
+;
+;
+const AboutSection = ()=>{
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("section", {
+        id: "about",
+        className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].section,
+        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+            className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].aboutGrid,
+            children: [
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                    className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].heroImageContainer,
+                    children: [
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ProfileCard$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__["default"], {
+                            name: "Hilmi",
+                            title: "Web Developer",
+                            handle: "voxouzee",
+                            avatarUrl: "/assets/profile.jpg",
+                            status: "Building cool stuff"
+                        }, void 0, false, {
+                            fileName: "[project]/components/AboutSection.js",
+                            lineNumber: 10,
+                            columnNumber: 21
+                        }, ("TURBOPACK compile-time value", void 0)),
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                            className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].glowOverlay
+                        }, void 0, false, {
+                            fileName: "[project]/components/AboutSection.js",
+                            lineNumber: 17,
+                            columnNumber: 21
+                        }, ("TURBOPACK compile-time value", void 0))
+                    ]
+                }, void 0, true, {
+                    fileName: "[project]/components/AboutSection.js",
+                    lineNumber: 9,
+                    columnNumber: 17
+                }, ("TURBOPACK compile-time value", void 0)),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                    className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].aboutText,
+                    children: [
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("h2", {
+                            className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].sectionTitle,
+                            children: "About Me"
+                        }, void 0, false, {
+                            fileName: "[project]/components/AboutSection.js",
+                            lineNumber: 21,
+                            columnNumber: 21
+                        }, ("TURBOPACK compile-time value", void 0)),
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("p", {
+                            className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].aboutDescription,
+                            children: "Aspiring Full Stack Developer and UI/UX Designer with hands-on experience in Laravel, Vite, and Tailwind CSS. Currently optimizing government HR operations at PUSDATIN through the development of automated monitoring dashboards. I possess a holistic view of software development, ranging from System Analysis (ERD/DFD) and Database Architecture to High-Fidelity Prototyping in Figma."
+                        }, void 0, false, {
+                            fileName: "[project]/components/AboutSection.js",
+                            lineNumber: 22,
+                            columnNumber: 21
+                        }, ("TURBOPACK compile-time value", void 0)),
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("p", {
+                            className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].aboutDescription,
+                            children: "Proven track record in delivering functional products, including a custom POS system for retail clients that reduced transaction times by 50% and a Top-10 University finalist project for GEMASTIK XVII. Passionate about creating clean, efficient code and seamless user experiences."
+                        }, void 0, false, {
+                            fileName: "[project]/components/AboutSection.js",
+                            lineNumber: 25,
+                            columnNumber: 21
+                        }, ("TURBOPACK compile-time value", void 0))
+                    ]
+                }, void 0, true, {
+                    fileName: "[project]/components/AboutSection.js",
+                    lineNumber: 20,
+                    columnNumber: 17
+                }, ("TURBOPACK compile-time value", void 0))
+            ]
+        }, void 0, true, {
+            fileName: "[project]/components/AboutSection.js",
+            lineNumber: 8,
+            columnNumber: 13
+        }, ("TURBOPACK compile-time value", void 0))
+    }, void 0, false, {
+        fileName: "[project]/components/AboutSection.js",
+        lineNumber: 7,
+        columnNumber: 9
+    }, ("TURBOPACK compile-time value", void 0));
+};
+const __TURBOPACK__default__export__ = AboutSection;
+__turbopack_async_result__();
+} catch(e) { __turbopack_async_result__(e); } }, false);}),
+"[project]/components/MagicCard.module.css [ssr] (css module)", ((__turbopack_context__) => {
+
+__turbopack_context__.v({
+  "content": "MagicCard-module__TL0fsW__content",
+  "magicCard": "MagicCard-module__TL0fsW__magicCard",
+  "particle": "MagicCard-module__TL0fsW__particle",
+  "ripple": "MagicCard-module__TL0fsW__ripple",
+});
+}),
+"[project]/components/MagicCard.js [ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "default",
+    ()=>__TURBOPACK__default__export__
+]);
+var __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__ = __turbopack_context__.i("[externals]/react/jsx-dev-runtime [external] (react/jsx-dev-runtime, cjs)");
+var __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__ = __turbopack_context__.i("[externals]/react [external] (react, cjs)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__ = __turbopack_context__.i("[project]/node_modules/gsap/index.js [ssr] (ecmascript) <locals>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$MagicCard$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__ = __turbopack_context__.i("[project]/components/MagicCard.module.css [ssr] (css module)");
+;
+;
+;
+;
+const DEFAULT_PARTICLE_COUNT = 12;
+const DEFAULT_GLOW_COLOR = '0, 71, 171'; // Cobalt Blue
+const createParticleElement = (x, y, color = DEFAULT_GLOW_COLOR)=>{
+    const el = document.createElement('div');
+    el.className = __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$MagicCard$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].particle;
+    el.style.cssText = `
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background: rgba(${color}, 1);
+    box-shadow: 0 0 6px rgba(${color}, 0.6);
+    pointer-events: none;
+    z-index: 100;
+    left: ${x}px;
+    top: ${y}px;
+  `;
+    return el;
+};
+const MagicCard = ({ children, className = '', particleCount = DEFAULT_PARTICLE_COUNT, glowColor = DEFAULT_GLOW_COLOR, enableTilt = true, clickEffect = true, glowRadius = 400 })=>{
+    const [mounted, setMounted] = (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__["useState"])(false);
+    const cardRef = (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__["useRef"])(null);
+    const particlesRef = (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__["useRef"])([]);
+    const timeoutsRef = (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__["useRef"])([]);
+    const isHoveredRef = (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__["useRef"])(false);
+    const memoizedParticles = (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__["useRef"])([]);
+    const particlesInitialized = (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__["useRef"])(false);
+    (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__["useEffect"])(()=>{
+        setMounted(true);
+    }, []);
+    const initializeParticles = (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__["useCallback"])(()=>{
+        if (particlesInitialized.current || !cardRef.current) return;
+        const { width, height } = cardRef.current.getBoundingClientRect();
+        memoizedParticles.current = Array.from({
+            length: particleCount
+        }, ()=>createParticleElement(Math.random() * width, Math.random() * height, glowColor));
+        particlesInitialized.current = true;
+    }, [
+        particleCount,
+        glowColor
+    ]);
+    const clearAllParticles = (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__["useCallback"])(()=>{
+        timeoutsRef.current.forEach(clearTimeout);
+        timeoutsRef.current = [];
+        particlesRef.current.forEach((particle)=>{
+            __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["gsap"].to(particle, {
+                scale: 0,
+                opacity: 0,
+                duration: 0.3,
+                ease: 'back.in(1.7)',
+                onComplete: ()=>{
+                    particle.parentNode?.removeChild(particle);
+                }
+            });
+        });
+        particlesRef.current = [];
+    }, []);
+    const animateParticles = (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__["useCallback"])(()=>{
+        if (!cardRef.current || !isHoveredRef.current) return;
+        if (!particlesInitialized.current) {
+            initializeParticles();
+        }
+        memoizedParticles.current.forEach((particle, index)=>{
+            const timeoutId = setTimeout(()=>{
+                if (!isHoveredRef.current || !cardRef.current) return;
+                const clone = particle.cloneNode(true);
+                cardRef.current.appendChild(clone);
+                particlesRef.current.push(clone);
+                __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["gsap"].fromTo(clone, {
+                    scale: 0,
+                    opacity: 0
+                }, {
+                    scale: 1,
+                    opacity: 1,
+                    duration: 0.3,
+                    ease: 'back.out(1.7)'
+                });
+                __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["gsap"].to(clone, {
+                    x: (Math.random() - 0.5) * 100,
+                    y: (Math.random() - 0.5) * 100,
+                    rotation: Math.random() * 360,
+                    duration: 2 + Math.random() * 2,
+                    ease: 'none',
+                    repeat: -1,
+                    yoyo: true
+                });
+                __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["gsap"].to(clone, {
+                    opacity: 0.3,
+                    duration: 1.5,
+                    ease: 'power2.inOut',
+                    repeat: -1,
+                    yoyo: true
+                });
+            }, index * 100);
+            timeoutsRef.current.push(timeoutId);
+        });
+    }, [
+        initializeParticles
+    ]);
+    (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__["useEffect"])(()=>{
+        if (!mounted || !cardRef.current) return;
+        const element = cardRef.current;
+        const handleMouseEnter = ()=>{
+            isHoveredRef.current = true;
+            animateParticles();
+            element.style.setProperty('--glow-intensity', '1');
+        };
+        const handleMouseLeave = ()=>{
+            isHoveredRef.current = false;
+            clearAllParticles();
+            element.style.setProperty('--glow-intensity', '0');
+            if (enableTilt) {
+                __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["gsap"].to(element, {
+                    rotateX: 0,
+                    rotateY: 0,
+                    duration: 0.3,
+                    ease: 'power2.out'
+                });
+            }
+        };
+        const handleMouseMove = (e)=>{
+            const rect = element.getBoundingClientRect();
+            const x = e.clientX - rect.left;
+            const y = e.clientY - rect.top;
+            // Update CSS variables for border glow
+            const relativeX = x / rect.width * 100;
+            const relativeY = y / rect.height * 100;
+            element.style.setProperty('--glow-x', `${relativeX}%`);
+            element.style.setProperty('--glow-y', `${relativeY}%`);
+            element.style.setProperty('--glow-radius', `${glowRadius}px`);
+            if (enableTilt) {
+                const centerX = rect.width / 2;
+                const centerY = rect.height / 2;
+                const rotateX = (y - centerY) / centerY * -10;
+                const rotateY = (x - centerX) / centerX * 10;
+                __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["gsap"].to(element, {
+                    rotateX,
+                    rotateY,
+                    duration: 0.1,
+                    ease: 'power2.out',
+                    transformPerspective: 1000
+                });
+            }
+        };
+        const handleClick = (e)=>{
+            if (!clickEffect) return;
+            const rect = element.getBoundingClientRect();
+            const x = e.clientX - rect.left;
+            const y = e.clientY - rect.top;
+            const maxDistance = Math.max(Math.hypot(x, y), Math.hypot(x - rect.width, y), Math.hypot(x, y - rect.height), Math.hypot(x - rect.width, y - rect.height));
+            const ripple = document.createElement('div');
+            ripple.className = __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$MagicCard$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].ripple;
+            ripple.style.cssText = `
+        position: absolute;
+        width: ${maxDistance * 2}px;
+        height: ${maxDistance * 2}px;
+        border-radius: 50%;
+        background: radial-gradient(circle, rgba(${glowColor}, 0.4) 0%, rgba(${glowColor}, 0.2) 30%, transparent 70%);
+        left: ${x - maxDistance}px;
+        top: ${y - maxDistance}px;
+        pointer-events: none;
+        z-index: 1000;
+      `;
+            element.appendChild(ripple);
+            __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__$3c$locals$3e$__["gsap"].fromTo(ripple, {
+                scale: 0,
+                opacity: 1
+            }, {
+                scale: 1,
+                opacity: 0,
+                duration: 0.8,
+                ease: 'power2.out',
+                onComplete: ()=>ripple.remove()
+            });
+        };
+        element.addEventListener('mouseenter', handleMouseEnter);
+        element.addEventListener('mouseleave', handleMouseLeave);
+        element.addEventListener('mousemove', handleMouseMove);
+        element.addEventListener('click', handleClick);
+        return ()=>{
+            isHoveredRef.current = false;
+            element.removeEventListener('mouseenter', handleMouseEnter);
+            element.removeEventListener('mouseleave', handleMouseLeave);
+            element.removeEventListener('mousemove', handleMouseMove);
+            element.removeEventListener('click', handleClick);
+            clearAllParticles();
+        };
+    }, [
+        mounted,
+        animateParticles,
+        clearAllParticles,
+        enableTilt,
+        clickEffect,
+        glowColor,
+        glowRadius
+    ]);
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+        ref: cardRef,
+        className: `${__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$MagicCard$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].magicCard} ${className}`,
+        style: {
+            '--glow-color': `rgba(${glowColor}, 1)`
+        },
+        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+            className: __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$MagicCard$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].content,
+            children: children
+        }, void 0, false, {
+            fileName: "[project]/components/MagicCard.js",
+            lineNumber: 234,
+            columnNumber: 13
+        }, ("TURBOPACK compile-time value", void 0))
+    }, void 0, false, {
+        fileName: "[project]/components/MagicCard.js",
+        lineNumber: 229,
+        columnNumber: 9
+    }, ("TURBOPACK compile-time value", void 0));
+};
+const __TURBOPACK__default__export__ = MagicCard;
+}),
+"[project]/components/ExperienceSection.js [ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "default",
+    ()=>__TURBOPACK__default__export__
+]);
+var __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__ = __turbopack_context__.i("[externals]/react/jsx-dev-runtime [external] (react/jsx-dev-runtime, cjs)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__ = __turbopack_context__.i("[project]/styles/Home.module.css [ssr] (css module)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$MagicCard$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/components/MagicCard.js [ssr] (ecmascript)");
+;
+;
+;
+const ExperienceSection = ()=>{
+    const experiences = [
+        {
+            title: "Full Stack Developer-Internship",
+            company: "Pusat Data dan Teknologi Informasi (PUSDATIN) PUPR",
+            period: "2026 - Present",
+            description: "Spearheading the end-to-end development of 'DashAlert,' an automated employee compliance dashboard using Laravel, Vite, and Tailwind CSS. Designed the intuitive UI in Figma and engineered a reactive frontend system to monitor 6 critical career milestones (Rank, Salary, Competency), projected to increase document compliance by over 90% for the Ministry's HR division."
+        },
+        {
+            title: "Backend Developer-Freelance",
+            company: "Retail and Groceries Company",
+            period: "2025",
+            description: "Engineered the backend architecture for 'Star Cashier,' a custom POS system handling complex multi-tier pricing logic and real-time inventory tracking. Utilized Laravel 10 and optimized MySQL queries to automate price calculations based on membership levels, reducing manual transaction processing time by 50% and eliminating stock discrepancies."
+        },
+        {
+            title: "An Undergraduated System Information Student",
+            company: "Universitas Negeri Semarang",
+            period: "2023 - Present",
+            description: "Majoring in Information Systems with a strong focus on Software Engineering, System Analysis, and UI/UX Design. Actively building a diverse portfolio ranging from E-commerce platforms (SepatuStore) to AI-driven Startup prototypes (TalentHive/Gemastik Top 10 University Selection) and comprehensive System Analysis blueprints (EventTix/Travelin)."
+        }
+    ];
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("section", {
+        id: "experience",
+        className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].section,
+        children: [
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].sectionHeader,
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("h2", {
+                        className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].sectionTitle,
+                        children: "Experience"
+                    }, void 0, false, {
+                        fileName: "[project]/components/ExperienceSection.js",
+                        lineNumber: 29,
+                        columnNumber: 17
+                    }, ("TURBOPACK compile-time value", void 0)),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("p", {
+                        className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].sectionSubtitle,
+                        children: "My journey and career highlights"
+                    }, void 0, false, {
+                        fileName: "[project]/components/ExperienceSection.js",
+                        lineNumber: 30,
+                        columnNumber: 17
+                    }, ("TURBOPACK compile-time value", void 0))
+                ]
+            }, void 0, true, {
+                fileName: "[project]/components/ExperienceSection.js",
+                lineNumber: 28,
+                columnNumber: 13
+            }, ("TURBOPACK compile-time value", void 0)),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].cardGrid,
+                children: experiences.map((exp, index)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$MagicCard$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__["default"], {
+                        className: `${__TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].modernCard} ${__TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].experienceCard}`,
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("span", {
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].badge,
+                                children: exp.period
+                            }, void 0, false, {
+                                fileName: "[project]/components/ExperienceSection.js",
+                                lineNumber: 36,
+                                columnNumber: 25
+                            }, ("TURBOPACK compile-time value", void 0)),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("h3", {
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].cardTitle,
+                                children: exp.title
+                            }, void 0, false, {
+                                fileName: "[project]/components/ExperienceSection.js",
+                                lineNumber: 37,
+                                columnNumber: 25
+                            }, ("TURBOPACK compile-time value", void 0)),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("p", {
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].expCompany,
+                                children: exp.company
+                            }, void 0, false, {
+                                fileName: "[project]/components/ExperienceSection.js",
+                                lineNumber: 38,
+                                columnNumber: 25
+                            }, ("TURBOPACK compile-time value", void 0)),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("p", {
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].cardDesc,
+                                children: exp.description
+                            }, void 0, false, {
+                                fileName: "[project]/components/ExperienceSection.js",
+                                lineNumber: 41,
+                                columnNumber: 25
+                            }, ("TURBOPACK compile-time value", void 0))
+                        ]
+                    }, index, true, {
+                        fileName: "[project]/components/ExperienceSection.js",
+                        lineNumber: 35,
+                        columnNumber: 21
+                    }, ("TURBOPACK compile-time value", void 0)))
+            }, void 0, false, {
+                fileName: "[project]/components/ExperienceSection.js",
+                lineNumber: 33,
+                columnNumber: 13
+            }, ("TURBOPACK compile-time value", void 0))
+        ]
+    }, void 0, true, {
+        fileName: "[project]/components/ExperienceSection.js",
+        lineNumber: 27,
+        columnNumber: 9
+    }, ("TURBOPACK compile-time value", void 0));
+};
+const __TURBOPACK__default__export__ = ExperienceSection;
+}),
+"[project]/components/ProjectModal.js [ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+return __turbopack_context__.a(async (__turbopack_handle_async_dependencies__, __turbopack_async_result__) => { try {
+
+__turbopack_context__.s([
+    "default",
+    ()=>__TURBOPACK__default__export__
+]);
+var __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__ = __turbopack_context__.i("[externals]/react/jsx-dev-runtime [external] (react/jsx-dev-runtime, cjs)");
+var __TURBOPACK__imported__module__$5b$externals$5d2f$framer$2d$motion__$5b$external$5d$__$28$framer$2d$motion$2c$__esm_import$2c$__$5b$project$5d2f$node_modules$2f$framer$2d$motion$29$__ = __turbopack_context__.i("[externals]/framer-motion [external] (framer-motion, esm_import, [project]/node_modules/framer-motion)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__ = __turbopack_context__.i("[project]/styles/Home.module.css [ssr] (css module)");
+var __turbopack_async_dependencies__ = __turbopack_handle_async_dependencies__([
+    __TURBOPACK__imported__module__$5b$externals$5d2f$framer$2d$motion__$5b$external$5d$__$28$framer$2d$motion$2c$__esm_import$2c$__$5b$project$5d2f$node_modules$2f$framer$2d$motion$29$__
+]);
+[__TURBOPACK__imported__module__$5b$externals$5d2f$framer$2d$motion__$5b$external$5d$__$28$framer$2d$motion$2c$__esm_import$2c$__$5b$project$5d2f$node_modules$2f$framer$2d$motion$29$__] = __turbopack_async_dependencies__.then ? (await __turbopack_async_dependencies__)() : __turbopack_async_dependencies__;
+;
+;
+;
+const ProjectModal = ({ project, isOpen, onClose })=>{
+    if (!project) return null;
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$externals$5d2f$framer$2d$motion__$5b$external$5d$__$28$framer$2d$motion$2c$__esm_import$2c$__$5b$project$5d2f$node_modules$2f$framer$2d$motion$29$__["AnimatePresence"], {
+        children: isOpen && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+            className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].modalOverlay,
+            onClick: onClose,
+            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$externals$5d2f$framer$2d$motion__$5b$external$5d$__$28$framer$2d$motion$2c$__esm_import$2c$__$5b$project$5d2f$node_modules$2f$framer$2d$motion$29$__["motion"].div, {
+                className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].modalContainer,
+                initial: {
+                    opacity: 0,
+                    scale: 0.9,
+                    y: 20
+                },
+                animate: {
+                    opacity: 1,
+                    scale: 1,
+                    y: 0
+                },
+                exit: {
+                    opacity: 0,
+                    scale: 0.9,
+                    y: 20
+                },
+                onClick: (e)=>e.stopPropagation(),
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("button", {
+                        className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].modalClose,
+                        onClick: onClose,
+                        children: "×"
+                    }, void 0, false, {
+                        fileName: "[project]/components/ProjectModal.js",
+                        lineNumber: 18,
+                        columnNumber: 25
+                    }, ("TURBOPACK compile-time value", void 0)),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                        className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].modalHeader,
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("h1", {
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].modalTitle,
+                                children: project.name
+                            }, void 0, false, {
+                                fileName: "[project]/components/ProjectModal.js",
+                                lineNumber: 21,
+                                columnNumber: 29
+                            }, ("TURBOPACK compile-time value", void 0)),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("p", {
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].modalCompany,
+                                children: project.company
+                            }, void 0, false, {
+                                fileName: "[project]/components/ProjectModal.js",
+                                lineNumber: 22,
+                                columnNumber: 29
+                            }, ("TURBOPACK compile-time value", void 0)),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("p", {
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].modalDate,
+                                children: project.date
+                            }, void 0, false, {
+                                fileName: "[project]/components/ProjectModal.js",
+                                lineNumber: 23,
+                                columnNumber: 29
+                            }, ("TURBOPACK compile-time value", void 0))
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/components/ProjectModal.js",
+                        lineNumber: 20,
+                        columnNumber: 25
+                    }, ("TURBOPACK compile-time value", void 0)),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                        className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].modalSeparator
+                    }, void 0, false, {
+                        fileName: "[project]/components/ProjectModal.js",
+                        lineNumber: 26,
+                        columnNumber: 25
+                    }, ("TURBOPACK compile-time value", void 0)),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                        className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].modalContent,
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].modalSection,
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("h2", {
+                                        children: "Program Overviews & Role Scope"
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/ProjectModal.js",
+                                        lineNumber: 31,
+                                        columnNumber: 33
+                                    }, ("TURBOPACK compile-time value", void 0)),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].modalSubSection,
+                                        children: [
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("p", {
+                                                dangerouslySetInnerHTML: {
+                                                    __html: project.overview
+                                                }
+                                            }, void 0, false, {
+                                                fileName: "[project]/components/ProjectModal.js",
+                                                lineNumber: 33,
+                                                columnNumber: 37
+                                            }, ("TURBOPACK compile-time value", void 0)),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("p", {
+                                                dangerouslySetInnerHTML: {
+                                                    __html: project.roleDetails
+                                                }
+                                            }, void 0, false, {
+                                                fileName: "[project]/components/ProjectModal.js",
+                                                lineNumber: 34,
+                                                columnNumber: 37
+                                            }, ("TURBOPACK compile-time value", void 0))
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "[project]/components/ProjectModal.js",
+                                        lineNumber: 32,
+                                        columnNumber: 33
+                                    }, ("TURBOPACK compile-time value", void 0))
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/components/ProjectModal.js",
+                                lineNumber: 30,
+                                columnNumber: 29
+                            }, ("TURBOPACK compile-time value", void 0)),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].modalSection,
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("h2", {
+                                        children: "Documentations & Scale"
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/ProjectModal.js",
+                                        lineNumber: 40,
+                                        columnNumber: 33
+                                    }, ("TURBOPACK compile-time value", void 0)),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].modalImageWrapper,
+                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("img", {
+                                            src: project.image,
+                                            alt: `${project.name} Documentation`,
+                                            className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].modalBodyImage
+                                        }, void 0, false, {
+                                            fileName: "[project]/components/ProjectModal.js",
+                                            lineNumber: 42,
+                                            columnNumber: 37
+                                        }, ("TURBOPACK compile-time value", void 0))
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/ProjectModal.js",
+                                        lineNumber: 41,
+                                        columnNumber: 33
+                                    }, ("TURBOPACK compile-time value", void 0)),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("p", {
+                                        dangerouslySetInnerHTML: {
+                                            __html: project.docScale
+                                        }
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/ProjectModal.js",
+                                        lineNumber: 44,
+                                        columnNumber: 33
+                                    }, ("TURBOPACK compile-time value", void 0))
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/components/ProjectModal.js",
+                                lineNumber: 39,
+                                columnNumber: 29
+                            }, ("TURBOPACK compile-time value", void 0)),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].modalSection,
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("h2", {
+                                        children: "The Problem & Challenges"
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/ProjectModal.js",
+                                        lineNumber: 49,
+                                        columnNumber: 33
+                                    }, ("TURBOPACK compile-time value", void 0)),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].modalSubSection,
+                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("p", {
+                                            dangerouslySetInnerHTML: {
+                                                __html: project.problem
+                                            }
+                                        }, void 0, false, {
+                                            fileName: "[project]/components/ProjectModal.js",
+                                            lineNumber: 51,
+                                            columnNumber: 37
+                                        }, ("TURBOPACK compile-time value", void 0))
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/ProjectModal.js",
+                                        lineNumber: 50,
+                                        columnNumber: 33
+                                    }, ("TURBOPACK compile-time value", void 0))
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/components/ProjectModal.js",
+                                lineNumber: 48,
+                                columnNumber: 29
+                            }, ("TURBOPACK compile-time value", void 0)),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].modalSection,
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("h2", {
+                                        children: "Solution"
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/ProjectModal.js",
+                                        lineNumber: 57,
+                                        columnNumber: 33
+                                    }, ("TURBOPACK compile-time value", void 0)),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].modalSubSection,
+                                        children: [
+                                            project.solutionHighlight && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("p", {
+                                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("strong", {
+                                                    dangerouslySetInnerHTML: {
+                                                        __html: project.solutionHighlight
+                                                    }
+                                                }, void 0, false, {
+                                                    fileName: "[project]/components/ProjectModal.js",
+                                                    lineNumber: 60,
+                                                    columnNumber: 44
+                                                }, ("TURBOPACK compile-time value", void 0))
+                                            }, void 0, false, {
+                                                fileName: "[project]/components/ProjectModal.js",
+                                                lineNumber: 60,
+                                                columnNumber: 41
+                                            }, ("TURBOPACK compile-time value", void 0)),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("ul", {
+                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].modalList,
+                                                children: project.solutions && project.solutions.map((step, i)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("li", {
+                                                        dangerouslySetInnerHTML: {
+                                                            __html: step
+                                                        }
+                                                    }, i, false, {
+                                                        fileName: "[project]/components/ProjectModal.js",
+                                                        lineNumber: 64,
+                                                        columnNumber: 45
+                                                    }, ("TURBOPACK compile-time value", void 0)))
+                                            }, void 0, false, {
+                                                fileName: "[project]/components/ProjectModal.js",
+                                                lineNumber: 62,
+                                                columnNumber: 37
+                                            }, ("TURBOPACK compile-time value", void 0))
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "[project]/components/ProjectModal.js",
+                                        lineNumber: 58,
+                                        columnNumber: 33
+                                    }, ("TURBOPACK compile-time value", void 0))
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/components/ProjectModal.js",
+                                lineNumber: 56,
+                                columnNumber: 29
+                            }, ("TURBOPACK compile-time value", void 0)),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].modalSection,
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("h2", {
+                                        children: "Final Impact"
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/ProjectModal.js",
+                                        lineNumber: 72,
+                                        columnNumber: 33
+                                    }, ("TURBOPACK compile-time value", void 0)),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].modalSubSection,
+                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("p", {
+                                            dangerouslySetInnerHTML: {
+                                                __html: project.impact
+                                            }
+                                        }, void 0, false, {
+                                            fileName: "[project]/components/ProjectModal.js",
+                                            lineNumber: 74,
+                                            columnNumber: 37
+                                        }, ("TURBOPACK compile-time value", void 0))
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/ProjectModal.js",
+                                        lineNumber: 73,
+                                        columnNumber: 33
+                                    }, ("TURBOPACK compile-time value", void 0))
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/components/ProjectModal.js",
+                                lineNumber: 71,
+                                columnNumber: 29
+                            }, ("TURBOPACK compile-time value", void 0))
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/components/ProjectModal.js",
+                        lineNumber: 28,
+                        columnNumber: 25
+                    }, ("TURBOPACK compile-time value", void 0))
+                ]
+            }, void 0, true, {
+                fileName: "[project]/components/ProjectModal.js",
+                lineNumber: 11,
+                columnNumber: 21
+            }, ("TURBOPACK compile-time value", void 0))
+        }, void 0, false, {
+            fileName: "[project]/components/ProjectModal.js",
+            lineNumber: 10,
+            columnNumber: 17
+        }, ("TURBOPACK compile-time value", void 0))
+    }, void 0, false, {
+        fileName: "[project]/components/ProjectModal.js",
+        lineNumber: 8,
+        columnNumber: 9
+    }, ("TURBOPACK compile-time value", void 0));
+};
+const __TURBOPACK__default__export__ = ProjectModal;
+__turbopack_async_result__();
+} catch(e) { __turbopack_async_result__(e); } }, false);}),
+"[project]/components/ProjectsSection.js [ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+return __turbopack_context__.a(async (__turbopack_handle_async_dependencies__, __turbopack_async_result__) => { try {
+
+__turbopack_context__.s([
+    "default",
+    ()=>__TURBOPACK__default__export__
+]);
+var __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__ = __turbopack_context__.i("[externals]/react/jsx-dev-runtime [external] (react/jsx-dev-runtime, cjs)");
+var __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__ = __turbopack_context__.i("[externals]/react [external] (react, cjs)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__ = __turbopack_context__.i("[project]/styles/Home.module.css [ssr] (css module)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$MagicCard$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/components/MagicCard.js [ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ProjectModal$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/components/ProjectModal.js [ssr] (ecmascript)");
+var __turbopack_async_dependencies__ = __turbopack_handle_async_dependencies__([
+    __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ProjectModal$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__
+]);
+[__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ProjectModal$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__] = __turbopack_async_dependencies__.then ? (await __turbopack_async_dependencies__)() : __turbopack_async_dependencies__;
+;
+;
+;
+;
+;
+const ProjectsSection = ()=>{
+    const [selectedProject, setSelectedProject] = (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__["useState"])(null);
+    const [isModalOpen, setIsModalOpen] = (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__["useState"])(false);
+    const handleCardClick = (project)=>{
+        setSelectedProject(project);
+        setIsModalOpen(true);
+    };
+    const projects = [
+        {
+            name: "DashAlert",
+            company: "PUSDATIN (Pusat Data dan Teknologi Informasi) PUPR Intern Project",
+            date: "Mar 2026",
+            desc: "An employee management platform for HR Division of the Ministry of PUPR to automate monitoring.",
+            image: "/assets/Dashalertpreview.png",
+            roles: [
+                "UI/UX Designer",
+                "FrontEnd Dev"
+            ],
+            tech: [
+                "Figma",
+                "Tailwind",
+                "Vite",
+                "Blade"
+            ],
+            overview: "DashAlert is an Employee Compliance & Notification Dashboard designed for the HR Division of the Ministry of PUPR to automate monitoring for critical career milestones and eliminate administrative oversight.",
+            roleDetails: "Role: <strong>UI/UX Designer & Frontend Developer</strong><br/><br/>Key Responsibilities:<ul><li>Translate complex bureaucratic workflows into intuitive, user-centric dashboards using Figma (Prototyping & Wireframing).</li><li>Construct high-performance, responsive interfaces using Tailwind CSS and Vite for instantaneous rendering.</li><li>Integrate the frontend UI with Laravel backend modules to ensure real-time data synchronization and notification accuracy.</li></ul>",
+            docScale: "Executed over a rigorous 5-month hybrid internship at PUSDATIN (Ministry of PUPR), this project involved modernizing the digital infrastructure for a massive workforce ecosystem.",
+            problem: "In previous years, employee monitoring at the Ministry was a standard manual and reactive operation with low efficiency. When I joined the team, I identified a core issue: Administrative Oversight. HR staff were overwhelmed, struggling to track thousands of concurrent deadlines for Rank Promotions and Salary Increments, which led to frequent errors and stalled career progression.<br/><br/>However, implementing this solution created a challenge: The Information Overload Dilemma. We needed to map six complex 'Failure Modules' (Rank, Salary, Competency, etc.) into a single screen. We risked having a cluttered, unintuitive interface that non-tech-savvy HR staff would reject, ultimately defeating the purpose of automation.",
+            solutionHighlight: "Modular Dashboard Architecture & Reactive Frontend Ecosystem",
+            solutions: [
+                "<strong>We adopted a Modular Dashboard Architecture.</strong> I designed a clean, card-based UI in Figma that strictly separates alerts by category (Rank vs. Salary), drastically reducing cognitive load and making complex data instantly digestible for non-technical users.",
+                "<strong>I engineered a Reactive Frontend Engine.</strong> By leveraging Tailwind CSS and Vite, I built a high-speed notification system that loads alerts instantly without heavy page refreshes, integrated seamlessly with the Laravel backend for real-time precision.",
+                "<strong>We prioritized Hybrid-Ready Accessibility.</strong> I optimized the platform for various viewports, ensuring HR staff can monitor compliance effectively and maintain productivity whether they are working from the office or remotely."
+            ],
+            impact: "This strategic overhaul is projected to drive a massive shift in operational efficiency, achieving a >90% Document Compliance Rate across the division. Beyond the metrics, we successfully transformed the core HR workflow from laborious 'Manual Checking' to sleek 'Automated Supervision,' ensuring rock-solid system stability and zero missed deadlines for civil servant career progression."
+        },
+        {
+            name: "Star Cashier",
+            company: "Retail and Groceries Freelance Final Project Web Development",
+            date: "Dec 2025",
+            desc: "A Retail Management & POS Digitalization platform for Wholesale & Retail Business Owners (MSMEs).",
+            image: "/assets/starkasirpreview.png",
+            roles: [
+                "BackEnd Dev"
+            ],
+            tech: [
+                "Laravel",
+                "JavaScript",
+                "MySQL"
+            ],
+            overview: "Star Cashier is a Retail Management & Point of Sale Digitalization platform designed for Wholesale & Retail Business Owners (MSMEs) to transform manual cash registers into a data-driven system with automated inventory tracking and complex pricing logic.",
+            roleDetails: "Role: <strong>Backend Developer</strong><br/><br/>Key Responsibilities:<ul><li>Design normalized MySQL schemas to handle complex relationships between products, member tiers, and transaction history.</li><li>Develop the 'Dynamic Pricing Engine' using Laravel 10 to calculate costs based on quantity breaks and membership levels automatically.</li><li>Implement Role-Based Access Control (RBAC) to secure Admin vs. Cashier dashboards and manage data flow via Eloquent ORM.</li></ul>",
+            docScale: "Executed over a focused 5-month timeline as a client-based Final Project, this initiative was delivered by a specialized team of 4 developers to modernize a real-world retail operation.",
+            problem: "In previous years, the client's operation was a standard manual bookkeeping system relying heavily on memory for pricing. When I joined the team, I identified a core issue: Operational Fragility. Human errors were rampant due to complex pricing models, leading to slow transaction speeds and frequent stock discrepancies that drained revenue.<br/><br/>However, implementing this solution created a challenge: The 'Multi-Tier' Logic Nightmare. The client required a pricing system where Product A has a different price depending on User Level (Gold/Silver) AND Quantity Purchased (Wholesale/Retail). Hardcoding this logic or using simple conditionals risked creating massive calculation errors and system lag during peak transaction hours.",
+            solutionHighlight: "Dynamic Pricing Engine & Scalable Database Architecture",
+            solutions: [
+                "<strong>I engineered a Scalable Database Design.</strong> I moved away from rigid structures and created a flexible MySQL schema that treats 'Prices' as separate entities linked to 'Member Tiers' and 'Quantity Ranges,' allowing the admin to adjust pricing rules dynamically without touching a single line of code.",
+                "<strong>I developed an Automated Pricing Service.</strong> Using Laravel 10, I built a dedicated Service Class that intercepts the 'Add to Cart' action. It instantly analyzes the customer's tier and quantity, fetching the correct price in milliseconds using optimized Eloquent queries.",
+                "<strong>I implemented an Audit Trail System.</strong> To solve the 'missing stock' issue, I built a strict 'Stock Adjustment' feature complete with timestamps and user logs, ensuring every item added or removed is fully accountable."
+            ],
+            impact: "The deployment of this system slashed transaction processing time by 50%, effectively shifting the business from manual calculation to high-speed auto-calculation. Crucially, we successfully eliminated pricing errors entirely, allowing the client to serve tiered customers instantly while the new 'Stock History' feature provided 100% transparency on inventory movement."
+        },
+        {
+            name: "SepatuStore",
+            company: "Final Project Software Engineering",
+            date: "Jun 2025",
+            desc: "An Online Retail Platform & Inventory System with a seamless and responsive shopping experience.",
+            image: "/assets/sepatustorepreview.png",
+            roles: [
+                "FrontEnd Dev"
+            ],
+            tech: [
+                "Tailwind",
+                "Vite",
+                "Blade"
+            ],
+            overview: "SepatuStore is an Online Retail Platform & Inventory System designed for General Consumers and Store Administrators to provide a seamless, secure, and responsive online shopping experience.",
+            roleDetails: "Role: <strong>Frontend Developer</strong><br/><br/>Key Responsibilities:<ul><li>Translate wireframes into functional, high-fidelity code using Laravel Blade templates and Bootstrap.</li><li>Ensure the shopping cart and checkout flows operate flawlessly across mobile and desktop interfaces through rigorous responsive design.</li><li>Develop the frontend logic for dynamic 'Search & Filter' mechanisms (Category, Price, Brand) using JavaScript.</li></ul>",
+            docScale: "Executed over a semester-long timeline as a Final Project, this initiative was driven by a collaborative team of 4 to simulate a full-scale digital retail environment.",
+            problem: "In many academic e-commerce initiatives, the focus is often heavily skewed toward backend logic, leaving the frontend feeling generic and unresponsive. When I joined the team, I identified a core issue: User Friction. The standard user journey was confusing; customers would get lost trying to filter products or view their cart, resulting in a disjointed experience.<br/><br/>However, implementing this solution created a challenge: The Information Density Dilemma. With a large catalog of shoes involving images, prices, sizes, and specs, the UI risked becoming cluttered and overwhelming. We risked falling into the 'Bootstrap Trap'—creating a site that functioned technically but looked indistinguishable from a generic template, lacking any unique brand identity.",
+            solutionHighlight: "Visual Hierarchy Strategy & Dynamic Blade Architecture",
+            solutions: [
+                "<strong>I implemented a strict Visual Hierarchy Strategy.</strong> I customized standard Bootstrap components by overriding CSS variables to forge a distinct brand identity, prioritizing 'Product Cards' with clear typography and whitespace to drastically reduce visual noise.",
+                "<strong>I architected Dynamic Blade Components.</strong> Instead of redundant coding, I built reusable Laravel Blade components for product listings and modals, ensuring absolute UI consistency across the Login, Catalog, and Checkout ecosystems.",
+                "<strong>I engineered a Mobile-First Checkout Flow.</strong> Realizing that modern users primarily browse via mobile, I redesigned the 'Cart & Checkout' tables to be fully responsive with collapsible views, preventing layout breakage on smaller screens."
+            ],
+            impact: "This frontend overhaul achieved 100% UI Responsiveness across all tested devices (Mobile, Tablet, Desktop) during the final stress test. Furthermore, we delivered a 'Market-Ready' interface that was lauded by evaluators for its intuitive navigation and professional aesthetic, clearly distinguishing the platform from standard academic prototypes."
+        },
+        {
+            name: "Travelin",
+            company: "Final Project Entrepreneurship",
+            date: "May 2025",
+            desc: "A Trust-Based Accommodation Platform for Gen Z Travelers to solve the 'trust deficit'.",
+            image: "/assets/Travelinpreview.png",
+            roles: [
+                "UI/UX Designer",
+                "System Analyst"
+            ],
+            tech: [
+                "Figma"
+            ],
+            overview: "Travelin is a Trust-Based Accommodation Platform designed for Gen Z Travelers and Budget-Conscious Families to solve the 'trust deficit' in travel booking through verified listings and secure escrow payments.",
+            roleDetails: "Role: <strong>UI/UX Designer & System Analyst</strong><br/><br/>Key Responsibilities:<ul><li>Architect the logical backbone (DFD, Flowchart, ERD) to support complex features like 'Escrow Payment' and 'Double-Verification' protocols.</li><li>Translate business requirements into Low-Fidelity wireframes and High-Fidelity interactive prototypes using Figma.</li><li>Craft a 'Preference-Based Search' interface that filters accommodation by 'Vibe' and strict budget constraints.</li></ul>",
+            docScale: "Developed over a semester-long Entrepreneurship Course, this project focused on the rigorous Conceptual & Prototyping Phase within a lean team of 2 to validate a high-potential startup model.",
+            problem: "In the current market, giants like Traveloka or Agoda focus heavily on quantity over quality transparency. When I analyzed the landscape, I identified a core issue: The 'Trust Deficit.' Users were constantly facing 'Catfishing' scenarios where photos didn't match reality, leading to a pervasive fear of scams when booking affordable, non-hotel accommodations.<br/><br/>However, designing this solution created a challenge: The 'Trust vs. Friction' Paradox. As a System Analyst, I needed a rigorous security flow involving AI verification and manual checks. We risked creating a user experience so strict and tedious that it would annoy users, effectively killing conversion rates before they even started.",
+            solutionHighlight: "Verified Visual Language & Escrow Logic Architecture",
+            solutions: [
+                "<strong>We established a 'Verified' Visual Language.</strong> I designed a UI that prioritizes 'Trust Signals' over mere aesthetics. Instead of just prices, the interface highlights 'Verified Badges' and 'Escrow Protection Status' prominently, giving users immediate peace of mind without requiring extra clicks.",
+                "<strong>I engineered the Escrow Logic Flow.</strong> Acting as the System Analyst, I mapped a detailed Data Flow Diagram (DFD) where funds are held in a temporary system and only released to the host after the guest successfully checks in, strictly eliminating the risk of fraud.",
+                "<strong>We introduced a Personalized 'Vibe' Search.</strong> Unlike competitors who filter strictly by price, I designed a search algorithm concept that filters by 'Experience' (e.g., WFH-friendly, Instagrammable, Quiet), directly targeting the specific psychographics of our Gen Z early adopters."
+            ],
+            impact: "We successfully completed 100% of the Product Blueprint, spanning from complex System Analysis (ERD/DFD) to a High-Fidelity Interactive Prototype. This comprehensive groundwork validated a sustainable Business Model (10% Commission) and resulted in a Pitch-Ready MVP that directly addresses the market gap for safe, transparent, and personalized travel booking."
+        },
+        {
+            name: "Konshare",
+            company: "Final Project Information Systems Analysis",
+            date: "Dec 2024",
+            desc: "An Enterprise Ticketing System Blueprint for High-Traffic Event Organizers.",
+            image: "/assets/konsharepreview.png",
+            roles: [
+                "System Analyst"
+            ],
+            tech: [
+                "Draw.io",
+                "DBeaver",
+                "Notion",
+                "GitHub"
+            ],
+            overview: "Konshare is an Enterprise Ticketing System Blueprint designed for High-Traffic Event Organizers to architect a fail-proof transaction logic that handles 'War Ticket' scenarios without system crashes or double-bookings.",
+            roleDetails: "Role: <strong>System Analyst</strong><br/><br/>Key Responsibilities:<ul><li>Analyze and visualize critical booking workflows using Flowcharts to identify process bottlenecks.</li><li>Design normalized Entity Relationship Diagrams (ERD) to guarantee database integrity and efficiency.</li><li>Map comprehensive system scope via Context Diagrams and Data Flow Diagrams (DFD) to trace input/output logic between users and payment gateways.</li></ul>",
+            docScale: "Executed over a rigorous 1-semester Information Systems Analysis Course, this project focused on the high-stakes Conceptual Design Phase within a lean team of 2 to validate complex transaction logic.",
+            problem: "In previous years, many existing ticketing platforms suffered from 'Race Conditions' during high-traffic events like concerts. The core issue wasn't just server capacity, but poor business logic—systems allowed two users to book the same seat simultaneously, causing transaction failures and immense user frustration.<br/><br/>However, designing this solution created a challenge: The 'Concurrency' Nightmare. We had to design a logic flow capable of handling thousands of requests per second. The critical risk was finding a way to 'lock' a seat instantly upon selection without crashing the database under the weight of excessive simultaneous queries.",
+            solutionHighlight: "Concurrency Logic & Normalized Data Architecture",
+            solutions: [
+                "<strong>I introduced the 'Temporary Lock' Mechanism.</strong> In the Flowchart and DFD, I engineered a 'Reservation State' process where selecting a seat triggers a strict 10-minute lock. If payment is not received within this window, the seat is automatically released, effectively neutralizing the double-booking issue.",
+                "<strong>I designed a Normalized ERD Structure.</strong> I created a relational database model that intentionally decouples 'Seat Inventory' from 'Transaction History.' This ensures that reading seat availability remains lightning-fast for users, while writing transaction data happens securely in the background.",
+                "<strong>We utilized the Waterfall Methodology.</strong> I argued for a rigid development plan for the system design document, asserting that for financial and transaction-heavy systems, requirements must be fixed and immutable before any code is written to ensure absolute security."
+            ],
+            impact: "This architectural rigor resulted in the delivery of 100% Comprehensive System Documentation (Flowchart, ERD, DFD Level 0-2). We successfully validated the logic against theoretical 'War Ticket' scenarios, providing a clear, error-free blueprint that a development team could immediately use to build a robust production system."
+        },
+        {
+            name: "TalentHive",
+            company: "Gemastik XVII Competition Idea",
+            date: "May 2024",
+            desc: "An AI-Powered Talent Development App to uncover hidden academic potentials.",
+            image: "/assets/Talenthivepreview.png",
+            roles: [
+                "UI/UX Designer"
+            ],
+            tech: [
+                "Figma"
+            ],
+            overview: "TalentHive is an AI-Powered Talent Development App designed for Gen Z Students to democratize career guidance (SDG 4) by leveraging Machine Learning to uncover and nurture hidden academic potentials.",
+            roleDetails: "Role: <strong>UI/UX Designer</strong><br/><br/>Key Responsibilities:<ul><li>Conduct User Research & Empathy Mapping to identify the specific pain points of students experiencing 'educational paralysis.'</li><li>Translate complex 'Machine Learning recommendations' into an intuitive, human-centric interface that simplifies data for non-technical users.</li><li>Create High-Fidelity prototypes for critical features like the 'ATS CV Generator' and 'Project Collaboration Hub' using Figma.</li></ul>",
+            docScale: "Developed over a semester for the prestigious GEMASTIK XVII competition, this project involved a lean team of 3 working to validate a high-impact social innovation model.",
+            problem: "In previous years, career guidance was a privilege limited by cost and accessibility, while existing educational apps were merely 'Course Catalogs'—static lists that failed to explain why a student should take a specific class. When I joined the team, I identified a core issue: The Direction Gap. Students were graduating with degrees but zero understanding of their true professional potential or how to articulate it.<br/><br/>However, implementing this solution created a challenge: The 'Black Box' UX Challenge. We aimed to use Machine Learning to analyze grades and interests, but raw data is intimidating. The design challenge was presenting this complex analysis to a teenager without overwhelming them. If the UI looked too technical or robotic, our Gen Z audience would immediately disengage.",
+            solutionHighlight: "Gamified AI Interface & Automated Professionalism",
+            solutions: [
+                "<strong>We pioneered the 'Gamified Growth' Interface.</strong> I pivoted the design philosophy from a static 'Dashboard' to a dynamic 'Journey Map.' Instead of presenting AI recommendations as a checklist, I visualized them as 'Quests' to be unlocked, effectively gamifying the self-discovery process to maintain high user engagement.",
+                "<strong>I designed for 'One-Click Professionalism.'</strong> Recognizing that students struggle with corporate formatting, I created a seamless flow where the app auto-converts a user's 'Activity Log' into a strictly formatted, recruiter-friendly ATS CV, bridging the critical gap between casual education and serious employment.",
+                "<strong>We integrated Collaborative Matchmaking.</strong> To solve the isolation of online learning, I designed a 'Project Partner Finder' feature. This social-first approach encourages peer-to-peer soft skill development, allowing users to find teammates based on complementary skill sets rather than just social circles."
+            ],
+            impact: "This innovative approach secured a Top 10 Finalist position in the rigorous Internal University Selection, passing the initial screening against dozens of other teams. Qualitatively, the prototype successfully validated that Gen Z students crave 'Personalized Guidance' over generic learning platforms, proving the viability of our holistic solution for SDG 4."
+        }
+    ];
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("section", {
+        id: "projects",
+        className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].section,
+        children: [
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].sectionHeader,
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("h2", {
+                        className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].sectionTitle,
+                        children: "Featured Projects"
+                    }, void 0, false, {
+                        fileName: "[project]/components/ProjectsSection.js",
+                        lineNumber: 141,
+                        columnNumber: 17
+                    }, ("TURBOPACK compile-time value", void 0)),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("p", {
+                        className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].sectionSubtitle,
+                        children: "A showcase of my recent engineering works and experiments"
+                    }, void 0, false, {
+                        fileName: "[project]/components/ProjectsSection.js",
+                        lineNumber: 142,
+                        columnNumber: 17
+                    }, ("TURBOPACK compile-time value", void 0))
+                ]
+            }, void 0, true, {
+                fileName: "[project]/components/ProjectsSection.js",
+                lineNumber: 140,
+                columnNumber: 13
+            }, ("TURBOPACK compile-time value", void 0)),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].cardGrid,
+                children: projects.map((proj, index)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                        onClick: ()=>handleCardClick(proj),
+                        style: {
+                            cursor: 'pointer'
+                        },
+                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$MagicCard$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__["default"], {
+                            className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].modernCard,
+                            children: [
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                    className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].certImage,
+                                    style: {
+                                        marginBottom: '1.5rem',
+                                        borderRadius: '12px'
+                                    },
+                                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("img", {
+                                        src: proj.image,
+                                        alt: proj.name
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/ProjectsSection.js",
+                                        lineNumber: 154,
+                                        columnNumber: 33
+                                    }, ("TURBOPACK compile-time value", void 0))
+                                }, void 0, false, {
+                                    fileName: "[project]/components/ProjectsSection.js",
+                                    lineNumber: 153,
+                                    columnNumber: 29
+                                }, ("TURBOPACK compile-time value", void 0)),
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                    style: {
+                                        marginBottom: '0.5rem'
+                                    },
+                                    children: [
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("span", {
+                                            className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].badge,
+                                            style: {
+                                                fontSize: '0.7rem',
+                                                padding: '0.3rem 0.8rem',
+                                                marginBottom: '0.5rem'
+                                            },
+                                            children: proj.date
+                                        }, void 0, false, {
+                                            fileName: "[project]/components/ProjectsSection.js",
+                                            lineNumber: 157,
+                                            columnNumber: 33
+                                        }, ("TURBOPACK compile-time value", void 0)),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("h3", {
+                                            className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].cardTitle,
+                                            children: proj.name
+                                        }, void 0, false, {
+                                            fileName: "[project]/components/ProjectsSection.js",
+                                            lineNumber: 158,
+                                            columnNumber: 33
+                                        }, ("TURBOPACK compile-time value", void 0))
+                                    ]
+                                }, void 0, true, {
+                                    fileName: "[project]/components/ProjectsSection.js",
+                                    lineNumber: 156,
+                                    columnNumber: 29
+                                }, ("TURBOPACK compile-time value", void 0)),
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("p", {
+                                    className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].cardDesc,
+                                    children: proj.desc
+                                }, void 0, false, {
+                                    fileName: "[project]/components/ProjectsSection.js",
+                                    lineNumber: 160,
+                                    columnNumber: 29
+                                }, ("TURBOPACK compile-time value", void 0)),
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                    className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].projectTags,
+                                    children: [
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                            className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].tagGroup,
+                                            children: proj.roles.map((role, i)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("span", {
+                                                    className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].roleTag,
+                                                    children: role
+                                                }, i, false, {
+                                                    fileName: "[project]/components/ProjectsSection.js",
+                                                    lineNumber: 165,
+                                                    columnNumber: 41
+                                                }, ("TURBOPACK compile-time value", void 0)))
+                                        }, void 0, false, {
+                                            fileName: "[project]/components/ProjectsSection.js",
+                                            lineNumber: 163,
+                                            columnNumber: 33
+                                        }, ("TURBOPACK compile-time value", void 0)),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                            className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].tagGroup,
+                                            style: {
+                                                marginBottom: 0
+                                            },
+                                            children: proj.tech.map((t, i)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("span", {
+                                                    className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].techTag,
+                                                    children: t
+                                                }, i, false, {
+                                                    fileName: "[project]/components/ProjectsSection.js",
+                                                    lineNumber: 170,
+                                                    columnNumber: 41
+                                                }, ("TURBOPACK compile-time value", void 0)))
+                                        }, void 0, false, {
+                                            fileName: "[project]/components/ProjectsSection.js",
+                                            lineNumber: 168,
+                                            columnNumber: 33
+                                        }, ("TURBOPACK compile-time value", void 0))
+                                    ]
+                                }, void 0, true, {
+                                    fileName: "[project]/components/ProjectsSection.js",
+                                    lineNumber: 162,
+                                    columnNumber: 29
+                                }, ("TURBOPACK compile-time value", void 0))
+                            ]
+                        }, void 0, true, {
+                            fileName: "[project]/components/ProjectsSection.js",
+                            lineNumber: 152,
+                            columnNumber: 25
+                        }, ("TURBOPACK compile-time value", void 0))
+                    }, index, false, {
+                        fileName: "[project]/components/ProjectsSection.js",
+                        lineNumber: 147,
+                        columnNumber: 21
+                    }, ("TURBOPACK compile-time value", void 0)))
+            }, void 0, false, {
+                fileName: "[project]/components/ProjectsSection.js",
+                lineNumber: 145,
+                columnNumber: 13
+            }, ("TURBOPACK compile-time value", void 0)),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ProjectModal$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__["default"], {
+                project: selectedProject,
+                isOpen: isModalOpen,
+                onClose: ()=>setIsModalOpen(false)
+            }, void 0, false, {
+                fileName: "[project]/components/ProjectsSection.js",
+                lineNumber: 179,
+                columnNumber: 13
+            }, ("TURBOPACK compile-time value", void 0))
+        ]
+    }, void 0, true, {
+        fileName: "[project]/components/ProjectsSection.js",
+        lineNumber: 139,
+        columnNumber: 9
+    }, ("TURBOPACK compile-time value", void 0));
+};
+const __TURBOPACK__default__export__ = ProjectsSection;
+__turbopack_async_result__();
+} catch(e) { __turbopack_async_result__(e); } }, false);}),
+"[project]/components/CertificatesSection.js [ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+return __turbopack_context__.a(async (__turbopack_handle_async_dependencies__, __turbopack_async_result__) => { try {
+
+__turbopack_context__.s([
+    "default",
+    ()=>__TURBOPACK__default__export__
+]);
+var __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__ = __turbopack_context__.i("[externals]/react/jsx-dev-runtime [external] (react/jsx-dev-runtime, cjs)");
+var __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__ = __turbopack_context__.i("[externals]/react [external] (react, cjs)");
+var __TURBOPACK__imported__module__$5b$externals$5d2f$framer$2d$motion__$5b$external$5d$__$28$framer$2d$motion$2c$__esm_import$2c$__$5b$project$5d2f$node_modules$2f$framer$2d$motion$29$__ = __turbopack_context__.i("[externals]/framer-motion [external] (framer-motion, esm_import, [project]/node_modules/framer-motion)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__ = __turbopack_context__.i("[project]/styles/Home.module.css [ssr] (css module)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$MagicCard$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/components/MagicCard.js [ssr] (ecmascript)");
+var __turbopack_async_dependencies__ = __turbopack_handle_async_dependencies__([
+    __TURBOPACK__imported__module__$5b$externals$5d2f$framer$2d$motion__$5b$external$5d$__$28$framer$2d$motion$2c$__esm_import$2c$__$5b$project$5d2f$node_modules$2f$framer$2d$motion$29$__
+]);
+[__TURBOPACK__imported__module__$5b$externals$5d2f$framer$2d$motion__$5b$external$5d$__$28$framer$2d$motion$2c$__esm_import$2c$__$5b$project$5d2f$node_modules$2f$framer$2d$motion$29$__] = __turbopack_async_dependencies__.then ? (await __turbopack_async_dependencies__)() : __turbopack_async_dependencies__;
+;
+;
+;
+;
+;
+const CertificatesSection = ()=>{
+    const [showAll, setShowAll] = (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__["useState"])(false);
+    const sectionRef = (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__["useRef"])(null);
+    const certifications = [
+        {
+            title: "Java Fundamentals",
+            provider: "Oracle Academy",
+            image: "/assets/certificate/Java_Fundamentals_–_English_Award_Of_Completion.jpg"
+        },
+        {
+            title: "DevOps",
+            provider: "Dicoding Indonesia",
+            image: "/assets/certificate/Devops dicoding.jpg"
+        },
+        {
+            title: "Junior Cybersecurity Analyst",
+            provider: "Cisco Networking Academy",
+            image: "/assets/certificate/Junior Cybersecurity Analyst Career Path.jpg"
+        },
+        {
+            title: "Introduction to GitHub",
+            provider: "Microsoft",
+            image: "/assets/certificate/Introduction to GitHub.jpg"
+        },
+        {
+            title: "Develop a Company Website with Wix",
+            provider: "Coursera",
+            image: "/assets/certificate/Develop a Company Website with Wix.jpeg"
+        },
+        {
+            title: "Creating Engaging Presentations with Mentimeter",
+            provider: "Coursera",
+            image: "/assets/certificate/Creating Engaging Presentations with Mentimeter.jpeg"
+        },
+        {
+            title: "Getting Started with Microsoft Excel",
+            provider: "Coursera",
+            image: "/assets/certificate/Getting Started with Microsoft Excel.jpeg"
+        },
+        {
+            title: "Basic Game Development using Scratch",
+            provider: "Coursera",
+            image: "/assets/certificate/Introduction to Basic Game Development using Scratch.jpeg"
+        },
+        {
+            title: "Build Community Driven Projects on GitHub",
+            provider: "Microsoft",
+            image: "/assets/certificate/Build community driven software projects on github.jpg"
+        },
+        {
+            title: "Contribute to an Open Source Project on GitHub",
+            provider: "Microsoft",
+            image: "/assets/certificate/Contribute to an open-source project on GitHub.jpg"
+        },
+        {
+            title: "Create an Open Source Program on GitHub",
+            provider: "Microsoft",
+            image: "/assets/certificate/Create an open-source program by using GitHub best practices.jpg"
+        },
+        {
+            title: "Maintain a Secure Repository on GitHub",
+            provider: "Microsoft",
+            image: "/assets/certificate/Maintain a secure repository by using GitHub best practices.jpg"
+        },
+        {
+            title: "Manage an InnerSource Program",
+            provider: "Microsoft",
+            image: "/assets/certificate/Manage an InnerSource program by using.jpg"
+        },
+        {
+            title: "Manage Repository Changes with Pull Requests",
+            provider: "Microsoft",
+            image: "/assets/certificate/Manage repository changes by using pull requests on GitHub.jpg"
+        },
+        {
+            title: "Migrate your Repository on GitHub",
+            provider: "Microsoft",
+            image: "/assets/certificate/Migrate your repository by using GitHub best practices.jpg"
+        },
+        {
+            title: "Upload your Project on GitHub",
+            provider: "Microsoft",
+            image: "/assets/certificate/Upload your project by using GitHub best practices.jpg"
+        }
+    ];
+    const handleToggle = ()=>{
+        if (showAll) {
+            // Scroll first
+            window.scrollTo({
+                top: sectionRef.current.offsetTop - 100,
+                behavior: 'smooth'
+            });
+            // Collapse after a slightly longer delay to ensure smooth tracking
+            setTimeout(()=>setShowAll(false), 300);
+        } else {
+            setShowAll(true);
+        }
+    };
+    const displayedCertificates = showAll ? certifications : certifications.slice(0, 6);
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("section", {
+        id: "certificates",
+        className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].section,
+        ref: sectionRef,
+        children: [
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].sectionHeader,
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("h2", {
+                        className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].sectionTitle,
+                        children: "Certificates"
+                    }, void 0, false, {
+                        fileName: "[project]/components/CertificatesSection.js",
+                        lineNumber: 112,
+                        columnNumber: 17
+                    }, ("TURBOPACK compile-time value", void 0)),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("p", {
+                        className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].sectionSubtitle,
+                        children: "Recognition of my continuous learning and professional growth"
+                    }, void 0, false, {
+                        fileName: "[project]/components/CertificatesSection.js",
+                        lineNumber: 113,
+                        columnNumber: 17
+                    }, ("TURBOPACK compile-time value", void 0))
+                ]
+            }, void 0, true, {
+                fileName: "[project]/components/CertificatesSection.js",
+                lineNumber: 111,
+                columnNumber: 13
+            }, ("TURBOPACK compile-time value", void 0)),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$externals$5d2f$framer$2d$motion__$5b$external$5d$__$28$framer$2d$motion$2c$__esm_import$2c$__$5b$project$5d2f$node_modules$2f$framer$2d$motion$29$__["motion"].div, {
+                layout: true,
+                className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].certGrid,
+                transition: {
+                    duration: 0.6,
+                    ease: [
+                        0.23,
+                        1,
+                        0.32,
+                        1
+                    ]
+                },
+                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$externals$5d2f$framer$2d$motion__$5b$external$5d$__$28$framer$2d$motion$2c$__esm_import$2c$__$5b$project$5d2f$node_modules$2f$framer$2d$motion$29$__["AnimatePresence"], {
+                    mode: "popLayout",
+                    initial: false,
+                    children: displayedCertificates.map((cert, index)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$externals$5d2f$framer$2d$motion__$5b$external$5d$__$28$framer$2d$motion$2c$__esm_import$2c$__$5b$project$5d2f$node_modules$2f$framer$2d$motion$29$__["motion"].div, {
+                            layout: true,
+                            initial: {
+                                opacity: 0,
+                                scale: 0.8,
+                                y: 30
+                            },
+                            animate: {
+                                opacity: 1,
+                                scale: 1,
+                                y: 0
+                            },
+                            exit: {
+                                opacity: 0,
+                                scale: 0.8,
+                                y: 30,
+                                transition: {
+                                    duration: 0.3
+                                }
+                            },
+                            transition: {
+                                type: "spring",
+                                stiffness: 260,
+                                damping: 20,
+                                delay: showAll && index >= 6 ? (index - 6) * 0.05 : 0
+                            },
+                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$MagicCard$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__["default"], {
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].certCard,
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].certImage,
+                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("img", {
+                                            src: cert.image,
+                                            alt: cert.title
+                                        }, void 0, false, {
+                                            fileName: "[project]/components/CertificatesSection.js",
+                                            lineNumber: 143,
+                                            columnNumber: 37
+                                        }, ("TURBOPACK compile-time value", void 0))
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/CertificatesSection.js",
+                                        lineNumber: 142,
+                                        columnNumber: 33
+                                    }, ("TURBOPACK compile-time value", void 0)),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].certInfo,
+                                        children: [
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("h3", {
+                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].certTitle,
+                                                children: cert.title
+                                            }, void 0, false, {
+                                                fileName: "[project]/components/CertificatesSection.js",
+                                                lineNumber: 146,
+                                                columnNumber: 37
+                                            }, ("TURBOPACK compile-time value", void 0)),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("p", {
+                                                className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].cardDesc,
+                                                style: {
+                                                    fontSize: '0.8rem'
+                                                },
+                                                children: cert.provider
+                                            }, void 0, false, {
+                                                fileName: "[project]/components/CertificatesSection.js",
+                                                lineNumber: 147,
+                                                columnNumber: 37
+                                            }, ("TURBOPACK compile-time value", void 0))
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "[project]/components/CertificatesSection.js",
+                                        lineNumber: 145,
+                                        columnNumber: 33
+                                    }, ("TURBOPACK compile-time value", void 0))
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/components/CertificatesSection.js",
+                                lineNumber: 141,
+                                columnNumber: 29
+                            }, ("TURBOPACK compile-time value", void 0))
+                        }, cert.title + index, false, {
+                            fileName: "[project]/components/CertificatesSection.js",
+                            lineNumber: 123,
+                            columnNumber: 25
+                        }, ("TURBOPACK compile-time value", void 0)))
+                }, void 0, false, {
+                    fileName: "[project]/components/CertificatesSection.js",
+                    lineNumber: 121,
+                    columnNumber: 17
+                }, ("TURBOPACK compile-time value", void 0))
+            }, void 0, false, {
+                fileName: "[project]/components/CertificatesSection.js",
+                lineNumber: 116,
+                columnNumber: 13
+            }, ("TURBOPACK compile-time value", void 0)),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                style: {
+                    display: 'flex',
+                    justifyContent: 'center',
+                    marginTop: '4rem'
+                },
+                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("button", {
+                    onClick: handleToggle,
+                    className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].secondaryBtn,
+                    style: {
+                        padding: '0.8rem 2.5rem',
+                        minWidth: '220px'
+                    },
+                    children: showAll ? 'Show Less' : 'Show All Certificates'
+                }, void 0, false, {
+                    fileName: "[project]/components/CertificatesSection.js",
+                    lineNumber: 156,
+                    columnNumber: 17
+                }, ("TURBOPACK compile-time value", void 0))
+            }, void 0, false, {
+                fileName: "[project]/components/CertificatesSection.js",
+                lineNumber: 155,
+                columnNumber: 13
+            }, ("TURBOPACK compile-time value", void 0))
+        ]
+    }, void 0, true, {
+        fileName: "[project]/components/CertificatesSection.js",
+        lineNumber: 110,
+        columnNumber: 9
+    }, ("TURBOPACK compile-time value", void 0));
+};
+const __TURBOPACK__default__export__ = CertificatesSection;
+__turbopack_async_result__();
+} catch(e) { __turbopack_async_result__(e); } }, false);}),
+"[project]/components/ContactSection.js [ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+__turbopack_context__.s([
+    "default",
+    ()=>__TURBOPACK__default__export__
+]);
+var __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__ = __turbopack_context__.i("[externals]/react/jsx-dev-runtime [external] (react/jsx-dev-runtime, cjs)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__ = __turbopack_context__.i("[project]/styles/Home.module.css [ssr] (css module)");
+;
+;
+const ContactSection = ()=>{
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("section", {
+        id: "contact",
+        className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].section,
+        children: [
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].sectionHeader,
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("h2", {
+                        className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].sectionTitle,
+                        children: "Let's Connect"
+                    }, void 0, false, {
+                        fileName: "[project]/components/ContactSection.js",
+                        lineNumber: 7,
+                        columnNumber: 17
+                    }, ("TURBOPACK compile-time value", void 0)),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("p", {
+                        className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].sectionSubtitle,
+                        children: "Available for new opportunities and creative collaborations"
+                    }, void 0, false, {
+                        fileName: "[project]/components/ContactSection.js",
+                        lineNumber: 8,
+                        columnNumber: 17
+                    }, ("TURBOPACK compile-time value", void 0))
+                ]
+            }, void 0, true, {
+                fileName: "[project]/components/ContactSection.js",
+                lineNumber: 6,
+                columnNumber: 13
+            }, ("TURBOPACK compile-time value", void 0)),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].contactGrid,
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("a", {
+                        href: "mailto:hilmiasardan@gmail.com",
+                        className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].contactLink,
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("svg", {
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].contactIcon,
+                                viewBox: "0 0 24 24",
+                                fill: "none",
+                                stroke: "currentColor",
+                                strokeWidth: "2",
+                                strokeLinecap: "round",
+                                strokeLinejoin: "round",
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("path", {
+                                        d: "M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/ContactSection.js",
+                                        lineNumber: 13,
+                                        columnNumber: 172
+                                    }, ("TURBOPACK compile-time value", void 0)),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("polyline", {
+                                        points: "22,6 12,13 2,6"
+                                    }, void 0, false, {
+                                        fileName: "[project]/components/ContactSection.js",
+                                        lineNumber: 13,
+                                        columnNumber: 265
+                                    }, ("TURBOPACK compile-time value", void 0))
+                                ]
+                            }, void 0, true, {
+                                fileName: "[project]/components/ContactSection.js",
+                                lineNumber: 13,
+                                columnNumber: 21
+                            }, ("TURBOPACK compile-time value", void 0)),
+                            "Email"
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/components/ContactSection.js",
+                        lineNumber: 12,
+                        columnNumber: 17
+                    }, ("TURBOPACK compile-time value", void 0)),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("a", {
+                        href: "https://github.com/muhammadhilmiasardan",
+                        target: "_blank",
+                        rel: "noopener noreferrer",
+                        className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].contactLink,
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("svg", {
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].contactIcon,
+                                viewBox: "0 0 24 24",
+                                fill: "currentColor",
+                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("path", {
+                                    d: "M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"
+                                }, void 0, false, {
+                                    fileName: "[project]/components/ContactSection.js",
+                                    lineNumber: 17,
+                                    columnNumber: 97
+                                }, ("TURBOPACK compile-time value", void 0))
+                            }, void 0, false, {
+                                fileName: "[project]/components/ContactSection.js",
+                                lineNumber: 17,
+                                columnNumber: 21
+                            }, ("TURBOPACK compile-time value", void 0)),
+                            "GitHub"
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/components/ContactSection.js",
+                        lineNumber: 16,
+                        columnNumber: 17
+                    }, ("TURBOPACK compile-time value", void 0)),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("a", {
+                        href: "https://www.linkedin.com/in/muhammad-hilmi-asardan/",
+                        target: "_blank",
+                        rel: "noopener noreferrer",
+                        className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].contactLink,
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("svg", {
+                                className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].contactIcon,
+                                viewBox: "0 0 24 24",
+                                fill: "currentColor",
+                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("path", {
+                                    d: "M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.238 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"
+                                }, void 0, false, {
+                                    fileName: "[project]/components/ContactSection.js",
+                                    lineNumber: 21,
+                                    columnNumber: 97
+                                }, ("TURBOPACK compile-time value", void 0))
+                            }, void 0, false, {
+                                fileName: "[project]/components/ContactSection.js",
+                                lineNumber: 21,
+                                columnNumber: 21
+                            }, ("TURBOPACK compile-time value", void 0)),
+                            "LinkedIn"
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/components/ContactSection.js",
+                        lineNumber: 20,
+                        columnNumber: 17
+                    }, ("TURBOPACK compile-time value", void 0))
+                ]
+            }, void 0, true, {
+                fileName: "[project]/components/ContactSection.js",
+                lineNumber: 11,
+                columnNumber: 13
+            }, ("TURBOPACK compile-time value", void 0))
+        ]
+    }, void 0, true, {
+        fileName: "[project]/components/ContactSection.js",
+        lineNumber: 5,
+        columnNumber: 9
+    }, ("TURBOPACK compile-time value", void 0));
+};
+const __TURBOPACK__default__export__ = ContactSection;
+}),
+"[project]/pages/index.js [ssr] (ecmascript)", ((__turbopack_context__) => {
+"use strict";
+
+return __turbopack_context__.a(async (__turbopack_handle_async_dependencies__, __turbopack_async_result__) => { try {
+
+__turbopack_context__.s([
+    "default",
+    ()=>Home
+]);
+var __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__ = __turbopack_context__.i("[externals]/react/jsx-dev-runtime [external] (react/jsx-dev-runtime, cjs)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$head$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/next/head.js [ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$Navbar$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/components/Navbar.js [ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$HeroSection$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/components/HeroSection.js [ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$AboutSection$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/components/AboutSection.js [ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ExperienceSection$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/components/ExperienceSection.js [ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ProjectsSection$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/components/ProjectsSection.js [ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$CertificatesSection$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/components/CertificatesSection.js [ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ContactSection$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/components/ContactSection.js [ssr] (ecmascript)");
+var __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__ = __turbopack_context__.i("[project]/styles/Home.module.css [ssr] (css module)");
+var __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__ = __turbopack_context__.i("[externals]/react [external] (react, cjs)");
+var __turbopack_async_dependencies__ = __turbopack_handle_async_dependencies__([
+    __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$Navbar$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__,
+    __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$HeroSection$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__,
+    __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$AboutSection$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__,
+    __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ProjectsSection$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__,
+    __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$CertificatesSection$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__
+]);
+[__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$Navbar$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__, __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$HeroSection$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__, __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$AboutSection$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__, __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ProjectsSection$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__, __TURBOPACK__imported__module__$5b$project$5d2f$components$2f$CertificatesSection$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__] = __turbopack_async_dependencies__.then ? (await __turbopack_async_dependencies__)() : __turbopack_async_dependencies__;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+;
+function Home() {
+    (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react__$5b$external$5d$__$28$react$2c$__cjs$29$__["useEffect"])(()=>{
+        // Ensure the page starts at the top on load
+        if ('scrollRestoration' in window.history) {
+            window.history.scrollRestoration = 'manual';
+        }
+        window.scrollTo(0, 0);
+    }, []);
+    return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["Fragment"], {
+        children: [
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                className: "bg-blob blob-1"
+            }, void 0, false, {
+                fileName: "[project]/pages/index.js",
+                lineNumber: 25,
+                columnNumber: 13
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                className: "bg-blob blob-2"
+            }, void 0, false, {
+                fileName: "[project]/pages/index.js",
+                lineNumber: 26,
+                columnNumber: 13
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                className: "abstract-light light-1"
+            }, void 0, false, {
+                fileName: "[project]/pages/index.js",
+                lineNumber: 27,
+                columnNumber: 13
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                className: "abstract-light light-2"
+            }, void 0, false, {
+                fileName: "[project]/pages/index.js",
+                lineNumber: 28,
+                columnNumber: 13
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                className: "abstract-light light-3"
+            }, void 0, false, {
+                fileName: "[project]/pages/index.js",
+                lineNumber: 29,
+                columnNumber: 13
+            }, this),
+            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("div", {
+                className: __TURBOPACK__imported__module__$5b$project$5d2f$styles$2f$Home$2e$module$2e$css__$5b$ssr$5d$__$28$css__module$29$__["default"].main,
+                children: [
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$head$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__["default"], {
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("title", {
+                                children: "Hilmi | Software Engineer Portfolio"
+                            }, void 0, false, {
+                                fileName: "[project]/pages/index.js",
+                                lineNumber: 33,
+                                columnNumber: 21
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("meta", {
+                                name: "description",
+                                content: "A premium software engineer portfolio built with Next.js and Framer Motion"
+                            }, void 0, false, {
+                                fileName: "[project]/pages/index.js",
+                                lineNumber: 34,
+                                columnNumber: 21
+                            }, this)
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/pages/index.js",
+                        lineNumber: 32,
+                        columnNumber: 17
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$Navbar$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
+                        fileName: "[project]/pages/index.js",
+                        lineNumber: 37,
+                        columnNumber: 17
+                    }, this),
+                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])("main", {
+                        children: [
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$HeroSection$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
+                                fileName: "[project]/pages/index.js",
+                                lineNumber: 40,
+                                columnNumber: 21
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$AboutSection$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
+                                fileName: "[project]/pages/index.js",
+                                lineNumber: 41,
+                                columnNumber: 21
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ExperienceSection$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
+                                fileName: "[project]/pages/index.js",
+                                lineNumber: 42,
+                                columnNumber: 21
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ProjectsSection$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
+                                fileName: "[project]/pages/index.js",
+                                lineNumber: 43,
+                                columnNumber: 21
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$CertificatesSection$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
+                                fileName: "[project]/pages/index.js",
+                                lineNumber: 44,
+                                columnNumber: 21
+                            }, this),
+                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$externals$5d2f$react$2f$jsx$2d$dev$2d$runtime__$5b$external$5d$__$28$react$2f$jsx$2d$dev$2d$runtime$2c$__cjs$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$components$2f$ContactSection$2e$js__$5b$ssr$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
+                                fileName: "[project]/pages/index.js",
+                                lineNumber: 45,
+                                columnNumber: 21
+                            }, this)
+                        ]
+                    }, void 0, true, {
+                        fileName: "[project]/pages/index.js",
+                        lineNumber: 39,
+                        columnNumber: 17
+                    }, this)
+                ]
+            }, void 0, true, {
+                fileName: "[project]/pages/index.js",
+                lineNumber: 31,
+                columnNumber: 13
+            }, this)
+        ]
+    }, void 0, true);
+}
+__turbopack_async_result__();
+} catch(e) { __turbopack_async_result__(e); } }, false);}),
+"[externals]/next/dist/shared/lib/no-fallback-error.external.js [external] (next/dist/shared/lib/no-fallback-error.external.js, cjs)", ((__turbopack_context__, module, exports) => {
+
+const mod = __turbopack_context__.x("next/dist/shared/lib/no-fallback-error.external.js", () => require("next/dist/shared/lib/no-fallback-error.external.js"));
+
+module.exports = mod;
+}),
+];
+
+//# sourceMappingURL=%5Broot-of-the-server%5D__9eee52af._.js.map

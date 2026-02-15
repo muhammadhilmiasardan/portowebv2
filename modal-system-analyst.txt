@@ -1,0 +1,273 @@
+### **DashAlert: System Architecture & Design**
+
+**PUSDATIN (Pusat Data dan Teknologi Informasi) PUPR Intern Project**
+
+**1. Program Overviews & Role Scope**
+
+**DashAlert** is an automated compliance ecosystem designed for the HR Division of the Ministry of PUPR. This system acts as the architectural backbone for monitoring critical career milestones, eliminating administrative oversight through strict logic validation.
+
+Role: **System Analyst**
+Key Responsibilities:
+
+* **System Architecture Mapping:** Designed the "To-Be" automated process architecture, replacing manual workflows with a logic-driven notification engine.
+* **Requirement Engineering:** Defined the functional specifications for six complex "Failure Modules" (Rank, Salary, Competency, etc.), ensuring the system logic covered all bureaucratic compliance variables.
+* **Integration Strategy:** Architected the API data flow requirements to bridge the frontend dashboard with legacy Laravel backend modules, ensuring real-time synchronization.
+
+**2. Documentations & Scale**
+
+Executed over a rigorous 5-month hybrid internship at PUSDATIN (Ministry of PUPR), this project involved re-architecting the digital infrastructure for a massive workforce ecosystem.
+
+**[Insert High-Res Documentation/Collage Here]**
+
+**3. The Problem & Challenges**
+
+In previous years, the Ministry's monitoring architecture was fragmented and manual. I identified a core structural issue: **Process Latency & Data Silos.** HR staff struggled to track thousands of concurrent deadlines, leading to critical administrative failures.
+
+The architectural challenge was **The Logic Complexity Dilemma.** We needed to map six distinct "Failure Modules" into a unified system without creating a "spaghetti code" mess. The risk was building a system so complex that it became unusable for non-technical staff.
+
+**4. Solution**
+
+**Modular Logic Architecture & Reactive Data Design**
+
+**I architected a Modular Data Structure.**
+I designed the system to strictly categorize alert logic into isolated segments (Rank vs. Salary). This architectural decision reduced cognitive load and ensured that data retrieval queries were optimized for specific modules rather than scanning the entire database.
+
+**I defined Reactive Notification Rules.**
+Instead of passive checks, I authored the logic for an event-driven notification engine. I specified the non-functional requirements for latency, ensuring that database triggers would push alerts instantly to the dashboard without overloading the server.
+
+**I optimized Hybrid-Workflow Constraints.**
+I analyzed the system's usage patterns to define "Hybrid-Ready" architectural constraints, ensuring the data delivery pipeline remained stable and fast whether accessed via the internal office intranet or public networks.
+
+**5. Final Impact**
+
+This architectural overhaul drove a massive shift in operational efficiency, achieving a >90% Document Compliance Rate. We successfully transformed the system from a "Passive Repository" into an "Active Supervisory Engine," ensuring rock-solid stability and zero missed deadlines.
+
+---
+
+### **Star Cashier: System Architecture & Design**
+
+**Retail and Groceries Freelance Final Project**
+
+**1. Program Overviews & Role Scope**
+
+**Star Cashier** is a Retail Management Platform designed to transform manual POS operations into a data-driven architecture. The system focuses on automated inventory tracking and a complex, multi-variable pricing engine.
+
+Role: **System Analyst**
+Key Responsibilities:
+
+* **Database Architecture:** Designed normalized MySQL Entity Relationship Diagrams (ERD) to manage complex dependencies between products, member tiers, and transaction logs.
+* **Logic Modeling:** Modeled the "Dynamic Pricing Engine," defining the mathematical algorithms for cost calculations based on quantity breaks and membership levels.
+* **Security & Access Design:** Defined the Role-Based Access Control (RBAC) matrix to secure the system architecture, ensuring strict separation between Admin and Cashier privileges.
+
+**2. Documentations & Scale**
+
+Executed over a focused 5-month timeline, this project was delivered by a specialized team of 4 to modernize the transactional architecture of a real-world retail operation.
+
+**[Insert High-Res Documentation/Collage Here]**
+
+**3. The Problem & Challenges**
+
+The client's previous operation relied on fragile manual bookkeeping. I identified a core architectural flaw: **Logic Scalability.** The client’s complex pricing model (tiered members + quantity discounts) was impossible to sustain without a robust computational engine.
+
+The challenge was **The "Multi-Tier" Logic Nightmare.** Hardcoding these variables would create a rigid, error-prone system. I had to architect a database and logic flow that could handle dynamic pricing variables without performance degradation.
+
+**4. Solution**
+
+**Dynamic Logic Modeling & Scalable Schema Design**
+
+**I engineered a Scalable Data Schema.**
+I moved away from rigid table structures and designed a flexible MySQL schema. I treated "Prices" as separate relational entities linked to "Member Tiers" and "Quantity Ranges," allowing the system to adapt to new pricing rules dynamically without code refactoring.
+
+**I specified the Automated Pricing Service Logic.**
+I documented the precise algorithmic flow for the "Add to Cart" interception. I defined how the system must cross-reference customer tier IDs with cart quantity to query the correct price point in milliseconds.
+
+**I designed the Audit Trail Workflow.**
+To ensure data integrity, I mapped the "Stock Adjustment" process flow. I mandated a system architecture that logs timestamps and user IDs for every single inventory mutation, creating an immutable audit trail.
+
+**5. Final Impact**
+
+The deployment of this architecture slashed transaction processing time by 50%. Crucially, the robust logic design eliminated pricing errors entirely, while the "Stock History" architecture provided 100% transparency on inventory movement.
+
+---
+
+### **SepatuStore: System Architecture & Design**
+
+**Final Project Software Engineering**
+
+**1. Program Overviews & Role Scope**
+
+**SepatuStore** is an E-Commerce Ecosystem designed to provide a seamless and secure transaction environment. The project focused on architecting a responsive data flow between the user interface and the inventory database.
+
+Role: **System Analyst**
+Key Responsibilities:
+
+* **Use Case Modeling:** Translated user requirements into detailed Use Case Diagrams and specifications for critical modules like the Shopping Cart and Checkout.
+* **Information Architecture (IA):** Designed the data hierarchy and filtering logic for the "Search & Filter" engine, optimizing query performance for high-volume product catalogs.
+* **Validation Logic Design:** Established strict data validation protocols for the checkout process to ensure database integrity across different client devices (Mobile/Desktop).
+
+**2. Documentations & Scale**
+
+Executed over a semester-long timeline, this initiative involved simulating a full-scale digital retail architecture within a collaborative team of 4.
+
+**[Insert High-Res Documentation/Collage Here]**
+
+**3. The Problem & Challenges**
+
+Many academic projects prioritize code quantity over structural quality, leading to disjointed user flows. I identified a core issue: **Process Fragmentation.** The user journey was broken due to undefined data pathways, causing customers to get lost during filtration and checkout.
+
+The architectural challenge was **The Information Density Dilemma.** The system had to manage heavy data loads (images, prices, specs). The challenge was structuring this data architecture so it could be queried and displayed without overwhelming the user or the server.
+
+**4. Solution**
+
+**Structured Information Architecture & Logic Standardization**
+
+**I implemented a Strict Information Architecture.**
+I defined the data attributes for "Product Cards" to prioritize essential information. This ensured the frontend architecture only requested and displayed data that was relevant, reducing visual noise and optimizing payload sizes.
+
+**I standardized Component Logic.**
+I created specifications for reusable logic modules (Login, Catalog, Checkout). This ensured consistent data handling behavior across the entire platform, reducing bugs and simplifying future maintenance.
+
+**I defined Mobile-First Logic Constraints.**
+I specified adaptive requirements for the "Cart & Checkout" data tables. I mandated a responsive data view logic that collapses non-essential columns on smaller screens to prevent layout breakage.
+
+**5. Final Impact**
+
+This analytical approach achieved 100% functional consistency across all device architectures. We delivered a "Market-Ready" system structure that was lauded for its logical navigation and robust data handling.
+
+---
+
+### **Travelin: System Architecture & Design**
+
+**Final Project Entrepreneurship**
+
+**1. Program Overviews & Role Scope**
+
+**Travelin** is a Trust-Based Accommodation Platform architected to solve the "trust deficit" in travel booking. The system design focuses on a "Double-Verification" backbone and a secure Escrow payment logic.
+
+Role: **System Analyst**
+Key Responsibilities:
+
+* **System Blueprinting:** Architected the logical backbone (DFD, Flowchart, ERD) to support complex "Escrow Payment" flows and "Host Verification" protocols.
+* **Fraud Detection Logic:** Mapped the business rules for the "Verification Engine," defining the strict database conditions required to validate a host.
+* **Search Algorithm Specification:** Defined the parameters for the "Preference-Based Search" logic, translating abstract "Vibes" into queryable database attributes.
+
+**2. Documentations & Scale**
+
+Developed over a semester, this project focused on the rigorous Conceptual Architecture & Prototyping Phase to validate a high-potential startup model.
+
+**[Insert High-Res Documentation/Collage Here]**
+
+**3. The Problem & Challenges**
+
+The market suffered from a "Trust Deficit" due to a lack of validation architecture. Existing platforms lacked the backend logic to verify listing authenticity effectively.
+
+The challenge was **The "Trust vs. Friction" Paradox.** I needed to design a rigorous security architecture (AI verification + manual checks) without creating a process so complex that it became a barrier to entry for users.
+
+**4. Solution**
+
+**Verification Workflow & Escrow Data Modeling**
+
+**I established the "Trust Signal" Logic.**
+I defined the system rules for awarding "Verified Badges." I architected a conditional logic flow where these statuses were only granted after specific database fields (ID check, Photo match) returned positive values.
+
+**I engineered the Escrow Logic Flow.**
+I mapped a detailed Data Flow Diagram (DFD) for the payment gateway. I designed a "Holding State" in the system where funds are locked and only released to the host's wallet after the guest triggers a "Success" check-in event.
+
+**I structured the "Vibe" Data Attributes.**
+I converted abstract concepts (e.g., "Instagrammable") into structured database tags. This allowed the search algorithm to perform complex filtering based on specific Gen Z psychographics, not just price or location.
+
+**5. Final Impact**
+
+We successfully completed 100% of the Product Blueprint, spanning from complex System Analysis (ERD/DFD) to High-Fidelity Logic validation. This comprehensive groundwork validated the Business Model and resulted in a Pitch-Ready MVP.
+
+---
+
+### **Konshare: System Architecture & Design**
+
+**Final Project Information Systems Analysis**
+
+**1. Program Overviews & Role Scope**
+
+**Konshare** is an Enterprise Ticketing System Blueprint designed to architect a fail-proof transaction logic. The focus was on handling "War Ticket" scenarios (high concurrency) without system crashes or double-bookings.
+
+Role: **System Analyst**
+Key Responsibilities:
+
+* **Workflow Optimization:** Visualized critical booking workflows using Flowcharts to identify and eliminate process bottlenecks during high-traffic surges.
+* **Data Modeling (ERD):** Designed normalized Entity Relationship Diagrams to guarantee database integrity and efficiency under heavy load.
+* **Scope & Data Flow Mapping:** Mapped comprehensive system scope via Context Diagrams and DFDs to trace input/output logic between users, payment gateways, and the database.
+
+**2. Documentations & Scale**
+
+Executed over a rigorous 1-semester Information Systems Analysis Course, this project focused on the high-stakes Conceptual Design Phase to validate complex transaction logic.
+
+**[Insert High-Res Documentation/Collage Here]**
+
+**3. The Problem & Challenges**
+
+Many ticketing platforms suffer from "Race Conditions" where poor business logic allows two users to book the same seat simultaneously. The core architectural issue was **Concurrency Management.**
+
+The challenge was **The "Concurrency" Nightmare.** I had to design a logic flow capable of handling thousands of requests per second and "locking" a seat instantly without crashing the database with excessive locking queries.
+
+**4. Solution**
+
+**Concurrency Logic & Normalized Data Architecture**
+
+**I introduced the "Temporary Lock" Mechanism.**
+In the Flowchart and DFD, I engineered a "Reservation State" process. I defined a logic rule where selecting a seat triggers a strict 10-minute database lock. If the payment gateway does not return a success signal, the system auto-releases the seat.
+
+**I designed a Normalized ERD Structure.**
+I decoupled "Seat Inventory" from "Transaction History" in the database model. This architectural decision ensured that reading seat availability remains lightning-fast, while writing transaction data happens securely in the background.
+
+**I utilized the Waterfall Methodology.**
+I enforced a rigid requirements phase. I argued that for financial transaction systems, the system architecture and logic must be immutable and fully validated before any code is written to ensure absolute security.
+
+**5. Final Impact**
+
+This architectural rigor resulted in the delivery of 100% Comprehensive System Documentation (Flowchart, ERD, DFD Level 0-2). We successfully validated the logic against theoretical "War Ticket" scenarios, providing an error-free blueprint for building a robust production system.
+
+---
+
+### **TalentHive: System Architecture & Design**
+
+**Gemastik XVII Competition Entry**
+
+**1. Program Overviews & Role Scope**
+
+**TalentHive** is an AI-Powered Talent Development Architecture designed to democratize career guidance. The system leverages Machine Learning logic to match students with hidden academic potentials.
+
+Role: **System Analyst**
+Key Responsibilities:
+
+* **Requirement Elicitation:** Conducted empathy mapping to define the functional requirements for students experiencing "educational paralysis."
+* **AI Logic Specification:** Defined the input/output rules for the Machine Learning engine, specifying how student data (grades, interests) is processed into a "Learning Path" recommendation.
+* **Feature Logic Mapping:** Mapped the data flow for the "ATS CV Generator" to ensure user inputs were correctly parsed and formatted into standard professional documents.
+
+**2. Documentations & Scale**
+
+Developed over a semester for the GEMASTIK XVII competition, this project involved a lean team of 3 working to validate a high-impact social innovation model.
+
+**[Insert High-Res Documentation/Collage Here]**
+
+**3. The Problem & Challenges**
+
+Existing apps were merely "Course Catalogs" with no intelligence. I identified a core issue: **The Direction Gap.** Students had data (grades) but no system logic to interpret that data into a career path.
+
+The architectural challenge was **The "Black Box" Data Challenge.** We wanted to use Machine Learning, but raw data is intimidating. I had to design a logical framework that presented complex data analysis to teenagers without overwhelming them.
+
+**4. Solution**
+
+**Gamified Data Logic & Automated Document Parsing**
+
+**I defined the "Gamified Growth" Logic.**
+I structured the system to present AI recommendations not as static lists, but as sequential "Quests." I designed a data structure that tracks progress and unlocks new tiers, effectively gamifying the user journey through logic.
+
+**I engineered the "One-Click Professionalism" Flow.**
+I designed the logic for an automated parser. I defined how the system takes unstructured "Activity Log" data and maps it to a rigid ATS-friendly template, bridging the gap between student inputs and corporate requirements.
+
+**I structured Collaborative Matchmaking Rules.**
+To solve isolation, I defined the matching algorithm for the "Project Partner Finder." I specified the logic to pair users based on complementary skill data rather than just social graphs.
+
+**5. Final Impact**
+
+This innovative approach secured a Top 10 Finalist position in the Internal University Selection. Qualitatively, the prototype validated that students crave "Personalized Guidance," proving the viability of our logic-driven architecture for SDG 4.

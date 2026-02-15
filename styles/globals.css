@@ -1,0 +1,187 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --primary: #0070f3;
+  --primary-glow: rgba(0, 112, 243, 0.3);
+  --secondary: #00dfd8;
+  --background: #000000;
+  --foreground: #ffffff;
+  --muted: #888888;
+  --glass: rgba(255, 255, 255, 0.05);
+  --glass-border: rgba(255, 255, 255, 0.1);
+  --font-main: 'Inter', sans-serif;
+  --font-heading: 'Outfit', sans-serif;
+
+  /* Cobalt Theme */
+  --cobalt-primary: #0047AB;
+  --cobalt-glow: rgba(0, 71, 171, 0.12);
+  --cobalt-soft: rgba(0, 112, 243, 0.05);
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-main);
+  scroll-behavior: smooth;
+}
+
+body {
+  position: relative;
+  min-height: 100vh;
+  /* Atmospheric Cobalt Background */
+  background-image:
+    radial-gradient(circle at 80% 20%, var(--cobalt-glow) 0%, transparent 40%),
+    radial-gradient(circle at 20% 80%, var(--cobalt-soft) 0%, transparent 40%),
+    radial-gradient(circle at 50% 50%, rgba(0, 71, 171, 0.05) 0%, transparent 60%);
+}
+
+/* Abstract Soft Lights */
+.abstract-light {
+  position: fixed;
+  border-radius: 50%;
+  filter: blur(100px);
+  z-index: -1;
+  opacity: 0.95;
+  pointer-events: none;
+  mix-blend-mode: screen;
+  animation: drift 20s infinite alternate ease-in-out;
+}
+
+.light-1 {
+  width: 1200px;
+  height: 1200px;
+  background: radial-gradient(circle, rgba(0, 150, 255, 0.6) 0%, rgba(0, 71, 171, 0.3) 35%, transparent 70%);
+  top: -20%;
+  right: -25%;
+}
+
+.light-2 {
+  width: 1100px;
+  height: 1100px;
+  background: radial-gradient(circle, rgba(0, 180, 255, 0.5) 0%, rgba(0, 71, 171, 0.25) 35%, transparent 70%);
+  bottom: -15%;
+  left: -20%;
+  animation-delay: -7s;
+  animation-duration: 25s;
+}
+
+.light-3 {
+  width: 1000px;
+  height: 1000px;
+  background: radial-gradient(circle, rgba(0, 200, 255, 0.4) 0%, rgba(0, 71, 171, 0.2) 45%, transparent 70%);
+  top: 30%;
+  left: 15%;
+  opacity: 0.7;
+  animation-delay: -12s;
+  animation-duration: 30s;
+}
+
+/* Grain Noise Overlay */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.12;
+  z-index: -3;
+  /* Move grain furthest back to avoid washing out lights */
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+  filter: contrast(120%) brightness(120%);
+}
+
+/* Background Blobs */
+.bg-blob {
+  position: fixed;
+  width: 700px;
+  height: 700px;
+  border-radius: 50%;
+  filter: blur(150px);
+  z-index: -2;
+  opacity: 0.25;
+  animation: float 20s infinite alternate;
+}
+
+.blob-1 {
+  background: var(--cobalt-primary);
+  top: -10%;
+  left: -10%;
+}
+
+.blob-2 {
+  background: var(--primary);
+  bottom: -10%;
+  right: -10%;
+  animation-delay: -5s;
+}
+
+@keyframes drift {
+  0% {
+    transform: translate(0, 0) scale(1) rotate(0deg);
+  }
+
+  50% {
+    transform: translate(100px, 50px) scale(1.15) rotate(10deg);
+  }
+
+  100% {
+    transform: translate(-50px, 120px) scale(0.85) rotate(-10deg);
+  }
+}
+
+@keyframes float {
+  0% {
+    transform: translate(0, 0) scale(1);
+  }
+
+  50% {
+    transform: translate(100px, 50px) scale(1.1);
+  }
+
+  100% {
+    transform: translate(-50px, 100px) scale(0.9);
+  }
+}
+
+/* Glassmorphism Utility */
+.glass {
+  background: var(--glass);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--glass-border);
+  border-radius: 16px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Highlight Text */
+.gradient-text {
+  background: linear-gradient(90deg, var(--primary), var(--secondary));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}

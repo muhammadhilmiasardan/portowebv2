@@ -1,0 +1,530 @@
+/* [project]/styles/Home.module.css [client] (css) */
+.Home-module__g21JLG__main {
+  flex-direction: column;
+  max-width: 1200px;
+  min-height: 100vh;
+  margin: 0 auto;
+  padding: 0 2rem;
+  display: flex;
+}
+
+.Home-module__g21JLG__navbarWrapper {
+  z-index: 1000;
+  justify-content: center;
+  padding: 0 1rem;
+  display: flex;
+  position: fixed;
+  top: 1.5rem;
+  left: 0;
+  right: 0;
+}
+
+.Home-module__g21JLG__navbar {
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 1100px;
+  padding: .75rem 2rem;
+  display: flex;
+}
+
+.Home-module__g21JLG__navLogo span {
+  letter-spacing: -1px;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.Home-module__g21JLG__navLinks {
+  gap: 2rem;
+  list-style: none;
+  display: flex;
+}
+
+.Home-module__g21JLG__navLinks a {
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  font-size: .85rem;
+  font-weight: 500;
+  transition: color .3s;
+}
+
+.Home-module__g21JLG__navLinks a:hover {
+  color: var(--foreground);
+}
+
+.Home-module__g21JLG__cvBtn {
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  border-radius: 8px;
+  padding: .5rem 1.25rem;
+  font-size: .85rem;
+  font-weight: 600;
+  transition: all .3s;
+}
+
+.Home-module__g21JLG__cvBtn:hover {
+  background: var(--glass-border);
+  transform: translateY(-1px);
+}
+
+.Home-module__g21JLG__hero {
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 6rem 0;
+  display: flex;
+}
+
+.Home-module__g21JLG__heroContent {
+  text-align: center;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 900px;
+  display: flex;
+}
+
+.Home-module__g21JLG__heroText {
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  display: flex;
+}
+
+.Home-module__g21JLG__badge {
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  color: var(--secondary);
+  border-radius: 99px;
+  margin-bottom: 2rem;
+  padding: .5rem 1rem;
+  font-size: .8rem;
+  font-weight: 500;
+  display: inline-block;
+}
+
+.Home-module__g21JLG__heroTitle {
+  letter-spacing: -.02em;
+  margin-bottom: 1.5rem;
+  font-size: clamp(2.5rem, 8vw, 4.5rem);
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.Home-module__g21JLG__heroSubtitle {
+  color: var(--muted);
+  max-width: 800px;
+  margin-bottom: 3rem;
+  font-size: 1.25rem;
+}
+
+.Home-module__g21JLG__heroCTA {
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 4rem;
+  display: flex;
+}
+
+.Home-module__g21JLG__primaryBtn {
+  background: var(--foreground);
+  color: var(--background);
+  border-radius: 12px;
+  padding: .8rem 2rem;
+  font-weight: 600;
+  transition: transform .3s, background .3s;
+}
+
+.Home-module__g21JLG__primaryBtn:hover {
+  background: #eee;
+  transform: translateY(-2px);
+}
+
+.Home-module__g21JLG__secondaryBtn {
+  background: var(--glass);
+  color: var(--foreground);
+  border: 1px solid var(--glass-border);
+  border-radius: 12px;
+  padding: .8rem 2rem;
+  font-weight: 600;
+  transition: transform .3s, background .3s;
+}
+
+.Home-module__g21JLG__secondaryBtn:hover {
+  background: #ffffff1a;
+  transform: translateY(-2px);
+}
+
+.Home-module__g21JLG__heroImageContainer {
+  flex: 1;
+  justify-content: center;
+  align-items: center;
+  min-height: 550px;
+  display: flex;
+  position: relative;
+}
+
+.Home-module__g21JLG__profileImage {
+  object-fit: cover;
+  z-index: 1;
+  border-radius: 32px;
+  position: relative;
+}
+
+.Home-module__g21JLG__glowOverlay {
+  background: var(--primary);
+  filter: blur(100px);
+  opacity: .3;
+  z-index: 0;
+  width: 400px;
+  height: 400px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.Home-module__g21JLG__section {
+  padding: 8rem 0;
+}
+
+.Home-module__g21JLG__sectionHeader {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.Home-module__g21JLG__bentoContainer {
+  padding-bottom: 8rem;
+}
+
+.Home-module__g21JLG__sectionTitle {
+  text-align: center;
+  margin-bottom: .5rem;
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.Home-module__g21JLG__sectionSubtitle {
+  color: var(--muted);
+  text-align: center;
+  margin-bottom: 4rem;
+  font-size: 1.1rem;
+}
+
+.Home-module__g21JLG__grid {
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: 180px;
+  gap: 1.25rem;
+  display: grid;
+}
+
+.Home-module__g21JLG__card {
+  flex-direction: column;
+  justify-content: flex-end;
+  height: 100%;
+  padding: 1.75rem;
+  transition: transform .3s cubic-bezier(.2, 0, 0, 1), border-color .3s;
+  display: flex;
+}
+
+.Home-module__g21JLG__card:hover {
+  transform: translateY(-5px);
+}
+
+.Home-module__g21JLG__cardTitle {
+  margin-bottom: .5rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.Home-module__g21JLG__cardDesc {
+  color: var(--muted);
+  font-size: .9rem;
+}
+
+.Home-module__g21JLG__row2 {
+  grid-row: span 2;
+}
+
+.Home-module__g21JLG__aboutGrid {
+  justify-content: space-between;
+  align-items: center;
+  gap: 4rem;
+  display: flex;
+}
+
+.Home-module__g21JLG__aboutText {
+  flex: 1;
+}
+
+.Home-module__g21JLG__aboutDescription {
+  color: var(--muted);
+  margin-bottom: 2rem;
+  font-size: 1.15rem;
+  line-height: 1.8;
+}
+
+.Home-module__g21JLG__cardGrid {
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+  display: grid;
+}
+
+.Home-module__g21JLG__modernCard {
+  border-radius: 24px;
+  height: 100%;
+  padding: 2.5rem;
+  transition: all .3s;
+}
+
+.Home-module__g21JLG__modernCard:hover {
+  background: #ffffff0d;
+  transform: translateY(-5px);
+}
+
+.Home-module__g21JLG__certGrid {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  display: grid;
+}
+
+.Home-module__g21JLG__certCard {
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.Home-module__g21JLG__certImage {
+  background: #111;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 200px;
+  display: flex;
+  overflow: hidden;
+}
+
+.Home-module__g21JLG__certImage img {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+  transition: transform .5s;
+}
+
+.Home-module__g21JLG__certCard:hover .Home-module__g21JLG__certImage img {
+  transform: scale(1.1);
+}
+
+.Home-module__g21JLG__certInfo {
+  padding: 1.5rem;
+}
+
+.Home-module__g21JLG__certTitle {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.Home-module__g21JLG__contactGrid {
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  display: flex;
+}
+
+.Home-module__g21JLG__contactLink {
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  color: var(--foreground);
+  border-radius: 12px;
+  align-items: center;
+  gap: .75rem;
+  padding: 1rem 2rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all .3s;
+  display: flex;
+}
+
+.Home-module__g21JLG__contactIcon {
+  width: 20px;
+  height: 20px;
+}
+
+.Home-module__g21JLG__contactLink:hover {
+  background: var(--glass-border);
+  transform: translateY(-2px);
+}
+
+.Home-module__g21JLG__footer {
+  border-top: 1px solid var(--glass-border);
+  text-align: center;
+  padding: 4rem 0;
+}
+
+.Home-module__g21JLG__footer p {
+  color: var(--muted);
+  margin-bottom: 1.5rem;
+  font-size: .9rem;
+}
+
+.Home-module__g21JLG__socialLinks {
+  justify-content: center;
+  gap: 2rem;
+  display: flex;
+}
+
+.Home-module__g21JLG__socialLinks a {
+  color: var(--muted);
+  font-weight: 500;
+  transition: color .3s;
+}
+
+.Home-module__g21JLG__socialLinks a:hover {
+  color: var(--secondary);
+}
+
+.Home-module__g21JLG__spotlightCard {
+  background: var(--glass);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--glass-border);
+  z-index: 1;
+  border-radius: 24px;
+  position: relative;
+}
+
+.Home-module__g21JLG__spotlight {
+  pointer-events: none;
+  z-index: 2;
+  transition: opacity .5s;
+  position: absolute;
+  inset: 0;
+}
+
+.Home-module__g21JLG__spotlightContent {
+  z-index: 3;
+  position: relative;
+}
+
+.Home-module__g21JLG__profileCardMain {
+  width: 320px;
+  padding: 0 !important;
+}
+
+.Home-module__g21JLG__profileCardBanner {
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  opacity: .8;
+  height: 100px;
+}
+
+.Home-module__g21JLG__profileCardContent {
+  text-align: center;
+  padding: 0 2rem 2rem;
+}
+
+.Home-module__g21JLG__profileCardAvatarWrapper {
+  border: 4px solid var(--background);
+  z-index: 5;
+  background: var(--background);
+  border-radius: 50%;
+  width: 100px;
+  height: 100px;
+  margin: -50px auto 1rem;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 4px 12px #0003;
+}
+
+.Home-module__g21JLG__profileCardAvatar {
+  object-fit: cover;
+}
+
+.Home-module__g21JLG__profileCardName {
+  margin-bottom: .25rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.Home-module__g21JLG__profileCardRole {
+  color: var(--muted);
+  margin-bottom: 1.5rem;
+  font-size: .9rem;
+}
+
+.Home-module__g21JLG__profileCardSocials {
+  justify-content: center;
+  gap: 1rem;
+  display: flex;
+}
+
+.Home-module__g21JLG__socialIcon {
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  width: 36px;
+  height: 36px;
+  color: var(--muted);
+  border-radius: 50%;
+  justify-content: center;
+  align-items: center;
+  font-size: .75rem;
+  font-weight: 700;
+  transition: all .3s;
+  display: flex;
+}
+
+.Home-module__g21JLG__socialIcon:hover {
+  color: var(--foreground);
+  background: var(--glass-border);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 1024px) {
+  .Home-module__g21JLG__navLinks {
+    display: none;
+  }
+
+  .Home-module__g21JLG__heroContent, .Home-module__g21JLG__aboutGrid {
+    text-align: center;
+    flex-direction: column;
+    gap: 3rem;
+  }
+
+  .Home-module__g21JLG__heroText {
+    flex-direction: column;
+    align-items: center;
+    max-width: 100%;
+    display: flex;
+  }
+
+  .Home-module__g21JLG__certGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .Home-module__g21JLG__certGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 900px) {
+  .Home-module__g21JLG__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .Home-module__g21JLG__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .Home-module__g21JLG__col2 {
+    grid-column: span 1;
+  }
+
+  .Home-module__g21JLG__row2 {
+    grid-row: span 1;
+  }
+}
+
+/*# sourceMappingURL=styles_Home_module_a1a83926.css.map*/
